@@ -1,0 +1,27 @@
+# Staging stack: docker compose --env-file .env.staging -f docker-compose.yml -f docker-compose.staging.yml up --build -d
+services:
+  db:
+    volumes:
+      - pgdata_staging:/var/lib/postgresql/data
+  backend:
+    build:
+      args:
+        APP_ENV: staging
+    environment:
+      APP_ENV: staging
+      CORS_ORIGINS: ${CORS_ORIGINS:-http://localhost:8081}
+      RATE_LIMIT_PER_MINUTE: ${RATE_LIMIT_PER_MINUTE:-60}
+      AUTH_ENABLED: ${AUTH_ENABLED:-true}
+      SECRET_KEY: ${SECRET_KEY:?set SECRET_KEY in .env.staging}
+      ADMIN_PASSWORD: ${ADMIN_PASSWORD:?set ADMIN_PASSWORD in .env.staging (at least 10 chars)}
+    ports:
+      - "127.0.0.1:8001:8000"
+  frontend:
+    build:
+      args:
+        BUILD_MODE: staging
+    ports:
+      - "127.0.0.1:${FRONTEND_PORT:-8081}:80"
+
+volumes:
+  pgdata_staging:

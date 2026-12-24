@@ -1,33 +1,82 @@
-# Production-style stack: http://localhost:8080
+# Base stack (combine with docker-compose.staging.yml or docker-compose.prod.yml)
+# Production-style default: http://localhost:8080
 services:
   db:
     image: postgres:16-alpine
+    restart: unless-stopped
     environment:
       POSTGRES_USER: agent
       POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?set POSTGRES_PASSWORD in .env}
-      POSTGRES_DB: agentbench
-    volumes: [pgdata:/var/lib/postgresql/data]
+      POSTGRES_DB: ${POSTGRES_DB:-agentbench}
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    networks:
+      - internal
     healthcheck:
-      test: ["CMD-SHELL", "pg_isready -U agent -d agentbench"]
+      test: ["CMD-SHELL", "pg_isready -U agent -d ${POSTGRES_DB:-agentbench}"]
       interval: 5s
+      timeout: 3s
       retries: 10
+
   backend:
-    build: { context: ., dockerfile: backend/Dockerfile }
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+      args:
+        APP_ENV: ${APP_ENV:-production}
+    restart: unless-stopped
     environment:
-      DATABASE_URL: postgresql+psycopg://agent:${POSTGRES_PASSWORD}@db:5432/agentbench
+      DATABASE_URL: postgresql+psycopg://agent:${POSTGRES_PASSWORD}@db:5432/${POSTGRES_DB:-agentbench}
       AUTH_ENABLED: ${AUTH_ENABLED:-true}
       SECRET_KEY: ${SECRET_KEY:-}
       ADMIN_USERNAME: ${ADMIN_USERNAME:-admin}
       ADMIN_PASSWORD: ${ADMIN_PASSWORD:-}
+      CORS_ORIGINS: ${CORS_ORIGINS:-http://localhost:8080}
+      RATE_LIMIT_PER_MINUTE: ${RATE_LIMIT_PER_MINUTE:-30}
       OPENAI_API_KEY: ${OPENAI_API_KEY:-}
       OPENAI_BASE_URL: ${OPENAI_BASE_URL:-}
       LLM_MODEL: ${LLM_MODEL:-gpt-4o-mini}
       LLM_PRICE_INPUT_PER_1M: ${LLM_PRICE_INPUT_PER_1M:-}
       LLM_PRICE_OUTPUT_PER_1M: ${LLM_PRICE_OUTPUT_PER_1M:-}
-    depends_on: { db: { condition: service_healthy } }
+      LLM_MAX_RUNS: ${LLM_MAX_RUNS:-200}
+    depends_on:
+      db:
+        condition: service_healthy
+    networks:
+      - internal
+    security_opt:
+      - no-new-privileges:true
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"
+
   frontend:
-    build: { context: ., dockerfile: frontend/Dockerfile }
-    ports: ["127.0.0.1:8080:80"]
-    depends_on: { backend: { condition: service_healthy } }
+    build:
+      context: .
+      dockerfile: frontend/Dockerfile
+      args:
+        BUILD_MODE: ${BUILD_MODE:-production}
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:${FRONTEND_PORT:-8080}:80"
+    depends_on:
+      backend:
+        condition: service_healthy
+    networks:
+      - internal
+    security_opt:
+      - no-new-privileges:true
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"
+
+networks:
+  internal:
+    driver: bridge
+
 volumes:
   pgdata:

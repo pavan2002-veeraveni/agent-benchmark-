@@ -1,0 +1,43 @@
+# Production stack: docker compose --env-file .env.production -f docker-compose.yml -f docker-compose.prod.yml up --build -d
+services:
+  db:
+    restart: always
+    volumes:
+      - pgdata_prod:/var/lib/postgresql/data
+    deploy:
+      resources:
+        limits:
+          memory: 1g
+          cpus: "1.0"
+  backend:
+    restart: always
+    build:
+      args:
+        APP_ENV: production
+    environment:
+      APP_ENV: production
+      AUTH_ENABLED: "true"
+      SECRET_KEY: ${SECRET_KEY:?set a long random SECRET_KEY in .env.production}
+      ADMIN_PASSWORD: ${ADMIN_PASSWORD:?set ADMIN_PASSWORD in .env.production (at least 10 chars)}
+      CORS_ORIGINS: ${CORS_ORIGINS:?set CORS_ORIGINS in .env.production}
+      RATE_LIMIT_PER_MINUTE: ${RATE_LIMIT_PER_MINUTE:-30}
+    deploy:
+      resources:
+        limits:
+          memory: 1g
+          cpus: "1.0"
+  frontend:
+    restart: always
+    build:
+      args:
+        BUILD_MODE: production
+    ports:
+      - "127.0.0.1:${FRONTEND_PORT:-8080}:80"
+    deploy:
+      resources:
+        limits:
+          memory: 256m
+          cpus: "0.5"
+
+volumes:
+  pgdata_prod:
