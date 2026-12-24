@@ -93,7 +93,7 @@ export default function Login({ onDone }: { onDone: () => void }) {
           {DEMO_USER && DEMO_PASS && (
             <div className="mt-5 rounded-xl border border-indigo-200/80 bg-indigo-50/70 p-3.5 text-xs">
               <div className="flex items-center justify-between gap-2">
-                <span className="font-semibold text-indigo-900">Local Demo Credentials</span>
+                <span className="font-semibold text-indigo-900">Demo Credentials</span>
                 <button
                   type="button"
                   onClick={fillDemo}
