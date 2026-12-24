@@ -1,0 +1,169 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    font-family: "Inter", ui-sans-serif, system-ui, -apple-system, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    color: #0f172a;
+    background-color: #f4f6fb;
+  }
+
+  body {
+    min-height: 100vh;
+    color: #0f172a;
+    background-color: #f4f6fb;
+    background-image:
+      radial-gradient(at 0% 0%, rgba(99, 102, 241, 0.08) 0px, transparent 48%),
+      radial-gradient(at 100% 0%, rgba(14, 165, 233, 0.08) 0px, transparent 45%),
+      radial-gradient(rgba(100, 116, 139, 0.18) 1px, transparent 1px);
+    background-size: 100% 100%, 100% 100%, 24px 24px;
+    background-attachment: fixed;
+  }
+
+  * {
+    border-color: #e2e8f0;
+  }
+
+  *:focus-visible {
+    outline: none;
+    box-shadow: 0 0 0 2px #f4f6fb, 0 0 0 4px rgba(99, 102, 241, 0.6);
+  }
+
+  table {
+    border-collapse: collapse;
+  }
+
+  th {
+    padding: 0.625rem 0.75rem;
+    text-align: left;
+    font-size: 11px;
+    line-height: 1rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: #64748b;
+    background-color: rgba(248, 250, 252, 0.9);
+  }
+
+  td {
+    padding: 0.625rem 0.75rem;
+    border-top: 1px solid #f1f5f9;
+    vertical-align: middle;
+    color: #334155;
+  }
+
+  tbody tr {
+    transition: background-color 150ms cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  tbody tr:hover {
+    background-color: rgba(248, 250, 252, 0.8);
+  }
+}
+
+@layer components {
+  .lab-glass {
+    background: rgba(255, 255, 255, 0.86);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+  }
+
+  .wall-pattern {
+    background-color: #1e293b;
+    background-image: repeating-linear-gradient(
+      -45deg,
+      rgba(255, 255, 255, 0.06),
+      rgba(255, 255, 255, 0.06) 5px,
+      transparent 5px,
+      transparent 10px
+    );
+  }
+
+  .goal-pattern {
+    background-image:
+      radial-gradient(circle at 50% 50%, rgba(16, 185, 129, 0.18) 0%, rgba(236, 253, 245, 0.9) 70%);
+  }
+
+  .login-backdrop {
+    background-color: #0f172a;
+    background-image:
+      radial-gradient(at 20% 20%, rgba(99, 102, 241, 0.35) 0px, transparent 55%),
+      radial-gradient(at 80% 10%, rgba(14, 165, 233, 0.28) 0px, transparent 50%),
+      radial-gradient(at 50% 90%, rgba(16, 185, 129, 0.22) 0px, transparent 50%),
+      linear-gradient(rgba(148, 163, 184, 0.08) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(148, 163, 184, 0.08) 1px, transparent 1px);
+    background-size: 100% 100%, 100% 100%, 100% 100%, 36px 36px, 36px 36px;
+  }
+
+  .hero-banner {
+    background: linear-gradient(135deg, #0f172a 0%, #1e293b 52%, #312e81 100%);
+    background-size: 200% 200%;
+  }
+
+  .input-field {
+    border-radius: 0.5rem;
+    border: 1px solid #cbd5e1;
+    background-color: #ffffff;
+    padding: 0.5rem 0.75rem;
+    font-size: 0.875rem;
+    line-height: 1.25rem;
+    color: #0f172a;
+    box-shadow: 0 1px 2px 0 rgba(15, 23, 42, 0.05);
+    transition: border-color 150ms ease, box-shadow 150ms ease;
+  }
+
+  .input-field::placeholder {
+    color: #94a3b8;
+  }
+
+  .input-field:hover {
+    border-color: #94a3b8;
+  }
+
+  .input-field:focus {
+    outline: none;
+    border-color: #6366f1;
+    box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.2);
+  }
+
+  .card-surface {
+    border-radius: 0.75rem;
+    border: 1px solid rgba(226, 232, 240, 0.8);
+    background-color: #ffffff;
+    box-shadow: 0 1px 2px 0 rgba(15, 23, 42, 0.04), 0 4px 16px -4px rgba(15, 23, 42, 0.06);
+    transition: box-shadow 200ms cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  .table-wrap {
+    overflow-x: auto;
+    border-radius: 0.5rem;
+    border: 1px solid rgba(226, 232, 240, 0.8);
+    background-color: #ffffff;
+  }
+
+  .custom-scroll::-webkit-scrollbar {
+    width: 7px;
+    height: 7px;
+  }
+
+  .custom-scroll::-webkit-scrollbar-track {
+    background: #f1f5f9;
+    border-radius: 9999px;
+  }
+
+  .custom-scroll::-webkit-scrollbar-thumb {
+    background: #cbd5e1;
+    border-radius: 9999px;
+  }
+
+  .custom-scroll::-webkit-scrollbar-thumb:hover {
+    background: #94a3b8;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}

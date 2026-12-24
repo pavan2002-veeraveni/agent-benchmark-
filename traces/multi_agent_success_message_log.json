@@ -1,0 +1,4519 @@
+{
+  "execution_id": "77e1b186-92e2-4bda-a3f5-001c31f5856f",
+  "agent_type": "multi",
+  "seed": 3,
+  "trial": 0,
+  "planner_mode": "offline",
+  "fault_config": {
+    "sensor": false,
+    "action": false,
+    "goal_change": false,
+    "after_step": 5,
+    "rate": 0.3
+  },
+  "success": true,
+  "failure_reason": null,
+  "blocked_at": null,
+  "steps_taken": 24,
+  "energy_remaining": 10,
+  "replans": 0,
+  "duration_ms": 6.022,
+  "steps": [
+    {
+      "index": 0,
+      "action": "move down",
+      "ok": true,
+      "result": "at (0, 1)",
+      "error_type": null,
+      "energy": 33,
+      "observation": null,
+      "state": {
+        "ok": true,
+        "step": 1,
+        "position": [
+          0,
+          1
+        ],
+        "energy": 33,
+        "keys": [],
+        "carrying": null,
+        "goal": [
+          4,
+          4
+        ],
+        "items": [
+          {
+            "pos": [
+              0,
+              4
+            ],
+            "name": "red_key"
+          },
+          {
+            "pos": [
+              2,
+              2
+            ],
+            "name": "blue_key"
+          },
+          {
+            "pos": [
+              4,
+              0
+            ],
+            "name": "parcel"
+          }
+        ],
+        "doors": [
+          {
+            "pos": [
+              0,
+              3
+            ],
+            "colour": "blue",
+            "open": false
+          },
+          {
+            "pos": [
+              4,
+              3
+            ],
+            "colour": "red",
+            "open": false
+          }
+        ],
+        "walls": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            3,
+            3
+          ]
+        ]
+      }
+    },
+    {
+      "index": 1,
+      "action": "move down",
+      "ok": true,
+      "result": "at (0, 2)",
+      "error_type": null,
+      "energy": 32,
+      "observation": null,
+      "state": {
+        "ok": true,
+        "step": 2,
+        "position": [
+          0,
+          2
+        ],
+        "energy": 32,
+        "keys": [],
+        "carrying": null,
+        "goal": [
+          4,
+          4
+        ],
+        "items": [
+          {
+            "pos": [
+              0,
+              4
+            ],
+            "name": "red_key"
+          },
+          {
+            "pos": [
+              2,
+              2
+            ],
+            "name": "blue_key"
+          },
+          {
+            "pos": [
+              4,
+              0
+            ],
+            "name": "parcel"
+          }
+        ],
+        "doors": [
+          {
+            "pos": [
+              0,
+              3
+            ],
+            "colour": "blue",
+            "open": false
+          },
+          {
+            "pos": [
+              4,
+              3
+            ],
+            "colour": "red",
+            "open": false
+          }
+        ],
+        "walls": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            3,
+            3
+          ]
+        ]
+      }
+    },
+    {
+      "index": 2,
+      "action": "move right",
+      "ok": true,
+      "result": "at (1, 2)",
+      "error_type": null,
+      "energy": 31,
+      "observation": null,
+      "state": {
+        "ok": true,
+        "step": 3,
+        "position": [
+          1,
+          2
+        ],
+        "energy": 31,
+        "keys": [],
+        "carrying": null,
+        "goal": [
+          4,
+          4
+        ],
+        "items": [
+          {
+            "pos": [
+              0,
+              4
+            ],
+            "name": "red_key"
+          },
+          {
+            "pos": [
+              2,
+              2
+            ],
+            "name": "blue_key"
+          },
+          {
+            "pos": [
+              4,
+              0
+            ],
+            "name": "parcel"
+          }
+        ],
+        "doors": [
+          {
+            "pos": [
+              0,
+              3
+            ],
+            "colour": "blue",
+            "open": false
+          },
+          {
+            "pos": [
+              4,
+              3
+            ],
+            "colour": "red",
+            "open": false
+          }
+        ],
+        "walls": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            3,
+            3
+          ]
+        ]
+      }
+    },
+    {
+      "index": 3,
+      "action": "move right",
+      "ok": true,
+      "result": "at (2, 2)",
+      "error_type": null,
+      "energy": 30,
+      "observation": null,
+      "state": {
+        "ok": true,
+        "step": 4,
+        "position": [
+          2,
+          2
+        ],
+        "energy": 30,
+        "keys": [],
+        "carrying": null,
+        "goal": [
+          4,
+          4
+        ],
+        "items": [
+          {
+            "pos": [
+              0,
+              4
+            ],
+            "name": "red_key"
+          },
+          {
+            "pos": [
+              2,
+              2
+            ],
+            "name": "blue_key"
+          },
+          {
+            "pos": [
+              4,
+              0
+            ],
+            "name": "parcel"
+          }
+        ],
+        "doors": [
+          {
+            "pos": [
+              0,
+              3
+            ],
+            "colour": "blue",
+            "open": false
+          },
+          {
+            "pos": [
+              4,
+              3
+            ],
+            "colour": "red",
+            "open": false
+          }
+        ],
+        "walls": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            3,
+            3
+          ]
+        ]
+      }
+    },
+    {
+      "index": 4,
+      "action": "pick",
+      "ok": true,
+      "result": "picked blue_key",
+      "error_type": null,
+      "energy": 29,
+      "observation": null,
+      "state": {
+        "ok": true,
+        "step": 5,
+        "position": [
+          2,
+          2
+        ],
+        "energy": 29,
+        "keys": [
+          "blue_key"
+        ],
+        "carrying": null,
+        "goal": [
+          4,
+          4
+        ],
+        "items": [
+          {
+            "pos": [
+              0,
+              4
+            ],
+            "name": "red_key"
+          },
+          {
+            "pos": [
+              4,
+              0
+            ],
+            "name": "parcel"
+          }
+        ],
+        "doors": [
+          {
+            "pos": [
+              0,
+              3
+            ],
+            "colour": "blue",
+            "open": true
+          },
+          {
+            "pos": [
+              4,
+              3
+            ],
+            "colour": "red",
+            "open": false
+          }
+        ],
+        "walls": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            3,
+            3
+          ]
+        ]
+      }
+    },
+    {
+      "index": 5,
+      "action": "move down",
+      "ok": true,
+      "result": "at (2, 3)",
+      "error_type": null,
+      "energy": 28,
+      "observation": null,
+      "state": {
+        "ok": true,
+        "step": 6,
+        "position": [
+          2,
+          3
+        ],
+        "energy": 28,
+        "keys": [
+          "blue_key"
+        ],
+        "carrying": null,
+        "goal": [
+          4,
+          4
+        ],
+        "items": [
+          {
+            "pos": [
+              0,
+              4
+            ],
+            "name": "red_key"
+          },
+          {
+            "pos": [
+              4,
+              0
+            ],
+            "name": "parcel"
+          }
+        ],
+        "doors": [
+          {
+            "pos": [
+              0,
+              3
+            ],
+            "colour": "blue",
+            "open": true
+          },
+          {
+            "pos": [
+              4,
+              3
+            ],
+            "colour": "red",
+            "open": false
+          }
+        ],
+        "walls": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            3,
+            3
+          ]
+        ]
+      }
+    },
+    {
+      "index": 6,
+      "action": "move left",
+      "ok": true,
+      "result": "at (1, 3)",
+      "error_type": null,
+      "energy": 27,
+      "observation": null,
+      "state": {
+        "ok": true,
+        "step": 7,
+        "position": [
+          1,
+          3
+        ],
+        "energy": 27,
+        "keys": [
+          "blue_key"
+        ],
+        "carrying": null,
+        "goal": [
+          4,
+          4
+        ],
+        "items": [
+          {
+            "pos": [
+              0,
+              4
+            ],
+            "name": "red_key"
+          },
+          {
+            "pos": [
+              4,
+              0
+            ],
+            "name": "parcel"
+          }
+        ],
+        "doors": [
+          {
+            "pos": [
+              0,
+              3
+            ],
+            "colour": "blue",
+            "open": true
+          },
+          {
+            "pos": [
+              4,
+              3
+            ],
+            "colour": "red",
+            "open": false
+          }
+        ],
+        "walls": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            3,
+            3
+          ]
+        ]
+      }
+    },
+    {
+      "index": 7,
+      "action": "move left",
+      "ok": true,
+      "result": "at (0, 3)",
+      "error_type": null,
+      "energy": 26,
+      "observation": null,
+      "state": {
+        "ok": true,
+        "step": 8,
+        "position": [
+          0,
+          3
+        ],
+        "energy": 26,
+        "keys": [
+          "blue_key"
+        ],
+        "carrying": null,
+        "goal": [
+          4,
+          4
+        ],
+        "items": [
+          {
+            "pos": [
+              0,
+              4
+            ],
+            "name": "red_key"
+          },
+          {
+            "pos": [
+              4,
+              0
+            ],
+            "name": "parcel"
+          }
+        ],
+        "doors": [
+          {
+            "pos": [
+              0,
+              3
+            ],
+            "colour": "blue",
+            "open": true
+          },
+          {
+            "pos": [
+              4,
+              3
+            ],
+            "colour": "red",
+            "open": false
+          }
+        ],
+        "walls": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            3,
+            3
+          ]
+        ]
+      }
+    },
+    {
+      "index": 8,
+      "action": "move down",
+      "ok": true,
+      "result": "at (0, 4)",
+      "error_type": null,
+      "energy": 25,
+      "observation": null,
+      "state": {
+        "ok": true,
+        "step": 9,
+        "position": [
+          0,
+          4
+        ],
+        "energy": 25,
+        "keys": [
+          "blue_key"
+        ],
+        "carrying": null,
+        "goal": [
+          4,
+          4
+        ],
+        "items": [
+          {
+            "pos": [
+              0,
+              4
+            ],
+            "name": "red_key"
+          },
+          {
+            "pos": [
+              4,
+              0
+            ],
+            "name": "parcel"
+          }
+        ],
+        "doors": [
+          {
+            "pos": [
+              0,
+              3
+            ],
+            "colour": "blue",
+            "open": true
+          },
+          {
+            "pos": [
+              4,
+              3
+            ],
+            "colour": "red",
+            "open": false
+          }
+        ],
+        "walls": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            3,
+            3
+          ]
+        ]
+      }
+    },
+    {
+      "index": 9,
+      "action": "pick",
+      "ok": true,
+      "result": "picked red_key",
+      "error_type": null,
+      "energy": 24,
+      "observation": null,
+      "state": {
+        "ok": true,
+        "step": 10,
+        "position": [
+          0,
+          4
+        ],
+        "energy": 24,
+        "keys": [
+          "blue_key",
+          "red_key"
+        ],
+        "carrying": null,
+        "goal": [
+          4,
+          4
+        ],
+        "items": [
+          {
+            "pos": [
+              4,
+              0
+            ],
+            "name": "parcel"
+          }
+        ],
+        "doors": [
+          {
+            "pos": [
+              0,
+              3
+            ],
+            "colour": "blue",
+            "open": true
+          },
+          {
+            "pos": [
+              4,
+              3
+            ],
+            "colour": "red",
+            "open": true
+          }
+        ],
+        "walls": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            3,
+            3
+          ]
+        ]
+      }
+    },
+    {
+      "index": 10,
+      "action": "move up",
+      "ok": true,
+      "result": "at (0, 3)",
+      "error_type": null,
+      "energy": 23,
+      "observation": null,
+      "state": {
+        "ok": true,
+        "step": 11,
+        "position": [
+          0,
+          3
+        ],
+        "energy": 23,
+        "keys": [
+          "blue_key",
+          "red_key"
+        ],
+        "carrying": null,
+        "goal": [
+          4,
+          4
+        ],
+        "items": [
+          {
+            "pos": [
+              4,
+              0
+            ],
+            "name": "parcel"
+          }
+        ],
+        "doors": [
+          {
+            "pos": [
+              0,
+              3
+            ],
+            "colour": "blue",
+            "open": true
+          },
+          {
+            "pos": [
+              4,
+              3
+            ],
+            "colour": "red",
+            "open": true
+          }
+        ],
+        "walls": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            3,
+            3
+          ]
+        ]
+      }
+    },
+    {
+      "index": 11,
+      "action": "move up",
+      "ok": true,
+      "result": "at (0, 2)",
+      "error_type": null,
+      "energy": 22,
+      "observation": null,
+      "state": {
+        "ok": true,
+        "step": 12,
+        "position": [
+          0,
+          2
+        ],
+        "energy": 22,
+        "keys": [
+          "blue_key",
+          "red_key"
+        ],
+        "carrying": null,
+        "goal": [
+          4,
+          4
+        ],
+        "items": [
+          {
+            "pos": [
+              4,
+              0
+            ],
+            "name": "parcel"
+          }
+        ],
+        "doors": [
+          {
+            "pos": [
+              0,
+              3
+            ],
+            "colour": "blue",
+            "open": true
+          },
+          {
+            "pos": [
+              4,
+              3
+            ],
+            "colour": "red",
+            "open": true
+          }
+        ],
+        "walls": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            3,
+            3
+          ]
+        ]
+      }
+    },
+    {
+      "index": 12,
+      "action": "move up",
+      "ok": true,
+      "result": "at (0, 1)",
+      "error_type": null,
+      "energy": 21,
+      "observation": null,
+      "state": {
+        "ok": true,
+        "step": 13,
+        "position": [
+          0,
+          1
+        ],
+        "energy": 21,
+        "keys": [
+          "blue_key",
+          "red_key"
+        ],
+        "carrying": null,
+        "goal": [
+          4,
+          4
+        ],
+        "items": [
+          {
+            "pos": [
+              4,
+              0
+            ],
+            "name": "parcel"
+          }
+        ],
+        "doors": [
+          {
+            "pos": [
+              0,
+              3
+            ],
+            "colour": "blue",
+            "open": true
+          },
+          {
+            "pos": [
+              4,
+              3
+            ],
+            "colour": "red",
+            "open": true
+          }
+        ],
+        "walls": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            3,
+            3
+          ]
+        ]
+      }
+    },
+    {
+      "index": 13,
+      "action": "move up",
+      "ok": true,
+      "result": "at (0, 0)",
+      "error_type": null,
+      "energy": 20,
+      "observation": null,
+      "state": {
+        "ok": true,
+        "step": 14,
+        "position": [
+          0,
+          0
+        ],
+        "energy": 20,
+        "keys": [
+          "blue_key",
+          "red_key"
+        ],
+        "carrying": null,
+        "goal": [
+          4,
+          4
+        ],
+        "items": [
+          {
+            "pos": [
+              4,
+              0
+            ],
+            "name": "parcel"
+          }
+        ],
+        "doors": [
+          {
+            "pos": [
+              0,
+              3
+            ],
+            "colour": "blue",
+            "open": true
+          },
+          {
+            "pos": [
+              4,
+              3
+            ],
+            "colour": "red",
+            "open": true
+          }
+        ],
+        "walls": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            3,
+            3
+          ]
+        ]
+      }
+    },
+    {
+      "index": 14,
+      "action": "move right",
+      "ok": true,
+      "result": "at (1, 0)",
+      "error_type": null,
+      "energy": 19,
+      "observation": null,
+      "state": {
+        "ok": true,
+        "step": 15,
+        "position": [
+          1,
+          0
+        ],
+        "energy": 19,
+        "keys": [
+          "blue_key",
+          "red_key"
+        ],
+        "carrying": null,
+        "goal": [
+          4,
+          4
+        ],
+        "items": [
+          {
+            "pos": [
+              4,
+              0
+            ],
+            "name": "parcel"
+          }
+        ],
+        "doors": [
+          {
+            "pos": [
+              0,
+              3
+            ],
+            "colour": "blue",
+            "open": true
+          },
+          {
+            "pos": [
+              4,
+              3
+            ],
+            "colour": "red",
+            "open": true
+          }
+        ],
+        "walls": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            3,
+            3
+          ]
+        ]
+      }
+    },
+    {
+      "index": 15,
+      "action": "move right",
+      "ok": true,
+      "result": "at (2, 0)",
+      "error_type": null,
+      "energy": 18,
+      "observation": null,
+      "state": {
+        "ok": true,
+        "step": 16,
+        "position": [
+          2,
+          0
+        ],
+        "energy": 18,
+        "keys": [
+          "blue_key",
+          "red_key"
+        ],
+        "carrying": null,
+        "goal": [
+          4,
+          4
+        ],
+        "items": [
+          {
+            "pos": [
+              4,
+              0
+            ],
+            "name": "parcel"
+          }
+        ],
+        "doors": [
+          {
+            "pos": [
+              0,
+              3
+            ],
+            "colour": "blue",
+            "open": true
+          },
+          {
+            "pos": [
+              4,
+              3
+            ],
+            "colour": "red",
+            "open": true
+          }
+        ],
+        "walls": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            3,
+            3
+          ]
+        ]
+      }
+    },
+    {
+      "index": 16,
+      "action": "move right",
+      "ok": true,
+      "result": "at (3, 0)",
+      "error_type": null,
+      "energy": 17,
+      "observation": null,
+      "state": {
+        "ok": true,
+        "step": 17,
+        "position": [
+          3,
+          0
+        ],
+        "energy": 17,
+        "keys": [
+          "blue_key",
+          "red_key"
+        ],
+        "carrying": null,
+        "goal": [
+          4,
+          4
+        ],
+        "items": [
+          {
+            "pos": [
+              4,
+              0
+            ],
+            "name": "parcel"
+          }
+        ],
+        "doors": [
+          {
+            "pos": [
+              0,
+              3
+            ],
+            "colour": "blue",
+            "open": true
+          },
+          {
+            "pos": [
+              4,
+              3
+            ],
+            "colour": "red",
+            "open": true
+          }
+        ],
+        "walls": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            3,
+            3
+          ]
+        ]
+      }
+    },
+    {
+      "index": 17,
+      "action": "move right",
+      "ok": true,
+      "result": "at (4, 0)",
+      "error_type": null,
+      "energy": 16,
+      "observation": null,
+      "state": {
+        "ok": true,
+        "step": 18,
+        "position": [
+          4,
+          0
+        ],
+        "energy": 16,
+        "keys": [
+          "blue_key",
+          "red_key"
+        ],
+        "carrying": null,
+        "goal": [
+          4,
+          4
+        ],
+        "items": [
+          {
+            "pos": [
+              4,
+              0
+            ],
+            "name": "parcel"
+          }
+        ],
+        "doors": [
+          {
+            "pos": [
+              0,
+              3
+            ],
+            "colour": "blue",
+            "open": true
+          },
+          {
+            "pos": [
+              4,
+              3
+            ],
+            "colour": "red",
+            "open": true
+          }
+        ],
+        "walls": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            3,
+            3
+          ]
+        ]
+      }
+    },
+    {
+      "index": 18,
+      "action": "pick",
+      "ok": true,
+      "result": "picked parcel",
+      "error_type": null,
+      "energy": 15,
+      "observation": null,
+      "state": {
+        "ok": true,
+        "step": 19,
+        "position": [
+          4,
+          0
+        ],
+        "energy": 15,
+        "keys": [
+          "blue_key",
+          "red_key"
+        ],
+        "carrying": "parcel",
+        "goal": [
+          4,
+          4
+        ],
+        "items": [],
+        "doors": [
+          {
+            "pos": [
+              0,
+              3
+            ],
+            "colour": "blue",
+            "open": true
+          },
+          {
+            "pos": [
+              4,
+              3
+            ],
+            "colour": "red",
+            "open": true
+          }
+        ],
+        "walls": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            3,
+            3
+          ]
+        ]
+      }
+    },
+    {
+      "index": 19,
+      "action": "move down",
+      "ok": true,
+      "result": "at (4, 1)",
+      "error_type": null,
+      "energy": 14,
+      "observation": null,
+      "state": {
+        "ok": true,
+        "step": 20,
+        "position": [
+          4,
+          1
+        ],
+        "energy": 14,
+        "keys": [
+          "blue_key",
+          "red_key"
+        ],
+        "carrying": "parcel",
+        "goal": [
+          4,
+          4
+        ],
+        "items": [],
+        "doors": [
+          {
+            "pos": [
+              0,
+              3
+            ],
+            "colour": "blue",
+            "open": true
+          },
+          {
+            "pos": [
+              4,
+              3
+            ],
+            "colour": "red",
+            "open": true
+          }
+        ],
+        "walls": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            3,
+            3
+          ]
+        ]
+      }
+    },
+    {
+      "index": 20,
+      "action": "move down",
+      "ok": true,
+      "result": "at (4, 2)",
+      "error_type": null,
+      "energy": 13,
+      "observation": null,
+      "state": {
+        "ok": true,
+        "step": 21,
+        "position": [
+          4,
+          2
+        ],
+        "energy": 13,
+        "keys": [
+          "blue_key",
+          "red_key"
+        ],
+        "carrying": "parcel",
+        "goal": [
+          4,
+          4
+        ],
+        "items": [],
+        "doors": [
+          {
+            "pos": [
+              0,
+              3
+            ],
+            "colour": "blue",
+            "open": true
+          },
+          {
+            "pos": [
+              4,
+              3
+            ],
+            "colour": "red",
+            "open": true
+          }
+        ],
+        "walls": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            3,
+            3
+          ]
+        ]
+      }
+    },
+    {
+      "index": 21,
+      "action": "move down",
+      "ok": true,
+      "result": "at (4, 3)",
+      "error_type": null,
+      "energy": 12,
+      "observation": null,
+      "state": {
+        "ok": true,
+        "step": 22,
+        "position": [
+          4,
+          3
+        ],
+        "energy": 12,
+        "keys": [
+          "blue_key",
+          "red_key"
+        ],
+        "carrying": "parcel",
+        "goal": [
+          4,
+          4
+        ],
+        "items": [],
+        "doors": [
+          {
+            "pos": [
+              0,
+              3
+            ],
+            "colour": "blue",
+            "open": true
+          },
+          {
+            "pos": [
+              4,
+              3
+            ],
+            "colour": "red",
+            "open": true
+          }
+        ],
+        "walls": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            3,
+            3
+          ]
+        ]
+      }
+    },
+    {
+      "index": 22,
+      "action": "move down",
+      "ok": true,
+      "result": "at (4, 4)",
+      "error_type": null,
+      "energy": 11,
+      "observation": null,
+      "state": {
+        "ok": true,
+        "step": 23,
+        "position": [
+          4,
+          4
+        ],
+        "energy": 11,
+        "keys": [
+          "blue_key",
+          "red_key"
+        ],
+        "carrying": "parcel",
+        "goal": [
+          4,
+          4
+        ],
+        "items": [],
+        "doors": [
+          {
+            "pos": [
+              0,
+              3
+            ],
+            "colour": "blue",
+            "open": true
+          },
+          {
+            "pos": [
+              4,
+              3
+            ],
+            "colour": "red",
+            "open": true
+          }
+        ],
+        "walls": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            3,
+            3
+          ]
+        ]
+      }
+    },
+    {
+      "index": 23,
+      "action": "drop",
+      "ok": true,
+      "result": "DELIVERED",
+      "error_type": "delivered",
+      "energy": 10,
+      "observation": null,
+      "state": {
+        "ok": true,
+        "step": 24,
+        "position": [
+          4,
+          4
+        ],
+        "energy": 10,
+        "keys": [
+          "blue_key",
+          "red_key"
+        ],
+        "carrying": null,
+        "goal": [
+          4,
+          4
+        ],
+        "items": [],
+        "doors": [
+          {
+            "pos": [
+              0,
+              3
+            ],
+            "colour": "blue",
+            "open": true
+          },
+          {
+            "pos": [
+              4,
+              3
+            ],
+            "colour": "red",
+            "open": true
+          }
+        ],
+        "walls": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            3,
+            3
+          ]
+        ]
+      }
+    }
+  ],
+  "plans": [],
+  "revisions": [],
+  "messages": [
+    {
+      "id": "d51cb6d1-1fa8-4b11-b9db-2a702b5363a5",
+      "sender": "scout",
+      "receiver": "planner",
+      "timestamp": "2026-12-24T04:44:07.604906+00:00",
+      "type": "observation",
+      "content": {
+        "ok": true,
+        "step": 0,
+        "position": [
+          0,
+          0
+        ],
+        "energy": 34,
+        "keys": [],
+        "carrying": null,
+        "goal": [
+          4,
+          4
+        ],
+        "items": [
+          {
+            "pos": [
+              0,
+              4
+            ],
+            "name": "red_key"
+          },
+          {
+            "pos": [
+              2,
+              2
+            ],
+            "name": "blue_key"
+          },
+          {
+            "pos": [
+              4,
+              0
+            ],
+            "name": "parcel"
+          }
+        ],
+        "doors": [
+          {
+            "pos": [
+              0,
+              3
+            ],
+            "colour": "blue",
+            "open": false
+          },
+          {
+            "pos": [
+              4,
+              3
+            ],
+            "colour": "red",
+            "open": false
+          }
+        ],
+        "walls": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            3,
+            3
+          ]
+        ]
+      },
+      "execution_id": "77e1b186-92e2-4bda-a3f5-001c31f5856f"
+    },
+    {
+      "id": "a77c97fd-d46b-49cc-b3b9-8ef000c40f44",
+      "sender": "planner",
+      "receiver": "actor",
+      "timestamp": "2026-12-24T04:44:07.605388+00:00",
+      "type": "instruction",
+      "content": {
+        "action": "move down",
+        "sub_goal": "need key, goal [4, 4]",
+        "energy_seen": 34
+      },
+      "execution_id": "77e1b186-92e2-4bda-a3f5-001c31f5856f"
+    },
+    {
+      "id": "68b3ddac-6f9e-49d2-9c5e-c7f5a4b480cb",
+      "sender": "actor",
+      "receiver": "planner",
+      "timestamp": "2026-12-24T04:44:07.605410+00:00",
+      "type": "action_result",
+      "content": {
+        "action": "move down",
+        "ok": true,
+        "message": "at (0, 1)"
+      },
+      "execution_id": "77e1b186-92e2-4bda-a3f5-001c31f5856f"
+    },
+    {
+      "id": "2b0b63ed-2594-4d97-ad1b-90ea64fd7530",
+      "sender": "scout",
+      "receiver": "planner",
+      "timestamp": "2026-12-24T04:44:07.605420+00:00",
+      "type": "observation",
+      "content": {
+        "ok": true,
+        "step": 1,
+        "position": [
+          0,
+          1
+        ],
+        "energy": 33,
+        "keys": [],
+        "carrying": null,
+        "goal": [
+          4,
+          4
+        ],
+        "items": [
+          {
+            "pos": [
+              0,
+              4
+            ],
+            "name": "red_key"
+          },
+          {
+            "pos": [
+              2,
+              2
+            ],
+            "name": "blue_key"
+          },
+          {
+            "pos": [
+              4,
+              0
+            ],
+            "name": "parcel"
+          }
+        ],
+        "doors": [
+          {
+            "pos": [
+              0,
+              3
+            ],
+            "colour": "blue",
+            "open": false
+          },
+          {
+            "pos": [
+              4,
+              3
+            ],
+            "colour": "red",
+            "open": false
+          }
+        ],
+        "walls": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            3,
+            3
+          ]
+        ]
+      },
+      "execution_id": "77e1b186-92e2-4bda-a3f5-001c31f5856f"
+    },
+    {
+      "id": "f3ad3ed3-0801-4f2e-a4d6-c28b6c9c2404",
+      "sender": "planner",
+      "receiver": "actor",
+      "timestamp": "2026-12-24T04:44:07.605880+00:00",
+      "type": "instruction",
+      "content": {
+        "action": "move down",
+        "sub_goal": "need key, goal [4, 4]",
+        "energy_seen": 33
+      },
+      "execution_id": "77e1b186-92e2-4bda-a3f5-001c31f5856f"
+    },
+    {
+      "id": "03d0014c-1825-4d3a-a7ba-cdaad077ec18",
+      "sender": "actor",
+      "receiver": "planner",
+      "timestamp": "2026-12-24T04:44:07.605898+00:00",
+      "type": "action_result",
+      "content": {
+        "action": "move down",
+        "ok": true,
+        "message": "at (0, 2)"
+      },
+      "execution_id": "77e1b186-92e2-4bda-a3f5-001c31f5856f"
+    },
+    {
+      "id": "3c8e4fbd-68f1-405a-ab8c-ad65a8155168",
+      "sender": "scout",
+      "receiver": "planner",
+      "timestamp": "2026-12-24T04:44:07.605908+00:00",
+      "type": "observation",
+      "content": {
+        "ok": true,
+        "step": 2,
+        "position": [
+          0,
+          2
+        ],
+        "energy": 32,
+        "keys": [],
+        "carrying": null,
+        "goal": [
+          4,
+          4
+        ],
+        "items": [
+          {
+            "pos": [
+              0,
+              4
+            ],
+            "name": "red_key"
+          },
+          {
+            "pos": [
+              2,
+              2
+            ],
+            "name": "blue_key"
+          },
+          {
+            "pos": [
+              4,
+              0
+            ],
+            "name": "parcel"
+          }
+        ],
+        "doors": [
+          {
+            "pos": [
+              0,
+              3
+            ],
+            "colour": "blue",
+            "open": false
+          },
+          {
+            "pos": [
+              4,
+              3
+            ],
+            "colour": "red",
+            "open": false
+          }
+        ],
+        "walls": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            3,
+            3
+          ]
+        ]
+      },
+      "execution_id": "77e1b186-92e2-4bda-a3f5-001c31f5856f"
+    },
+    {
+      "id": "d33d5a6a-fac8-4573-8835-f402512f95b4",
+      "sender": "planner",
+      "receiver": "actor",
+      "timestamp": "2026-12-24T04:44:07.606362+00:00",
+      "type": "instruction",
+      "content": {
+        "action": "move right",
+        "sub_goal": "need key, goal [4, 4]",
+        "energy_seen": 32
+      },
+      "execution_id": "77e1b186-92e2-4bda-a3f5-001c31f5856f"
+    },
+    {
+      "id": "8c3f8034-900f-4a91-9f49-f82d56b7295e",
+      "sender": "actor",
+      "receiver": "planner",
+      "timestamp": "2026-12-24T04:44:07.606379+00:00",
+      "type": "action_result",
+      "content": {
+        "action": "move right",
+        "ok": true,
+        "message": "at (1, 2)"
+      },
+      "execution_id": "77e1b186-92e2-4bda-a3f5-001c31f5856f"
+    },
+    {
+      "id": "5249bbc9-483f-42c7-bd14-f63e74165604",
+      "sender": "scout",
+      "receiver": "planner",
+      "timestamp": "2026-12-24T04:44:07.606390+00:00",
+      "type": "observation",
+      "content": {
+        "ok": true,
+        "step": 3,
+        "position": [
+          1,
+          2
+        ],
+        "energy": 31,
+        "keys": [],
+        "carrying": null,
+        "goal": [
+          4,
+          4
+        ],
+        "items": [
+          {
+            "pos": [
+              0,
+              4
+            ],
+            "name": "red_key"
+          },
+          {
+            "pos": [
+              2,
+              2
+            ],
+            "name": "blue_key"
+          },
+          {
+            "pos": [
+              4,
+              0
+            ],
+            "name": "parcel"
+          }
+        ],
+        "doors": [
+          {
+            "pos": [
+              0,
+              3
+            ],
+            "colour": "blue",
+            "open": false
+          },
+          {
+            "pos": [
+              4,
+              3
+            ],
+            "colour": "red",
+            "open": false
+          }
+        ],
+        "walls": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            3,
+            3
+          ]
+        ]
+      },
+      "execution_id": "77e1b186-92e2-4bda-a3f5-001c31f5856f"
+    },
+    {
+      "id": "b406f76e-69de-4c9f-b5cb-9cc0bfcec212",
+      "sender": "planner",
+      "receiver": "actor",
+      "timestamp": "2026-12-24T04:44:07.606815+00:00",
+      "type": "instruction",
+      "content": {
+        "action": "move right",
+        "sub_goal": "need key, goal [4, 4]",
+        "energy_seen": 31
+      },
+      "execution_id": "77e1b186-92e2-4bda-a3f5-001c31f5856f"
+    },
+    {
+      "id": "45cf00a9-faaf-41fc-ad2e-67a8c587d890",
+      "sender": "actor",
+      "receiver": "planner",
+      "timestamp": "2026-12-24T04:44:07.606833+00:00",
+      "type": "action_result",
+      "content": {
+        "action": "move right",
+        "ok": true,
+        "message": "at (2, 2)"
+      },
+      "execution_id": "77e1b186-92e2-4bda-a3f5-001c31f5856f"
+    },
+    {
+      "id": "258aff5e-c2a2-4d79-bc7c-cde21681d55a",
+      "sender": "scout",
+      "receiver": "planner",
+      "timestamp": "2026-12-24T04:44:07.606843+00:00",
+      "type": "observation",
+      "content": {
+        "ok": true,
+        "step": 4,
+        "position": [
+          2,
+          2
+        ],
+        "energy": 30,
+        "keys": [],
+        "carrying": null,
+        "goal": [
+          4,
+          4
+        ],
+        "items": [
+          {
+            "pos": [
+              0,
+              4
+            ],
+            "name": "red_key"
+          },
+          {
+            "pos": [
+              2,
+              2
+            ],
+            "name": "blue_key"
+          },
+          {
+            "pos": [
+              4,
+              0
+            ],
+            "name": "parcel"
+          }
+        ],
+        "doors": [
+          {
+            "pos": [
+              0,
+              3
+            ],
+            "colour": "blue",
+            "open": false
+          },
+          {
+            "pos": [
+              4,
+              3
+            ],
+            "colour": "red",
+            "open": false
+          }
+        ],
+        "walls": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            3,
+            3
+          ]
+        ]
+      },
+      "execution_id": "77e1b186-92e2-4bda-a3f5-001c31f5856f"
+    },
+    {
+      "id": "513c8027-13c8-4da3-82e6-170f89a8ec31",
+      "sender": "planner",
+      "receiver": "actor",
+      "timestamp": "2026-12-24T04:44:07.607284+00:00",
+      "type": "instruction",
+      "content": {
+        "action": "pick",
+        "sub_goal": "need key, goal [4, 4]",
+        "energy_seen": 30
+      },
+      "execution_id": "77e1b186-92e2-4bda-a3f5-001c31f5856f"
+    },
+    {
+      "id": "4198928c-8fb8-42f1-9dec-401dfbd71c7a",
+      "sender": "actor",
+      "receiver": "planner",
+      "timestamp": "2026-12-24T04:44:07.607301+00:00",
+      "type": "action_result",
+      "content": {
+        "action": "pick",
+        "ok": true,
+        "message": "picked blue_key"
+      },
+      "execution_id": "77e1b186-92e2-4bda-a3f5-001c31f5856f"
+    },
+    {
+      "id": "aedda9f7-eb47-4c21-ba31-47dd573b8369",
+      "sender": "scout",
+      "receiver": "planner",
+      "timestamp": "2026-12-24T04:44:07.607312+00:00",
+      "type": "observation",
+      "content": {
+        "ok": true,
+        "step": 5,
+        "position": [
+          2,
+          2
+        ],
+        "energy": 29,
+        "keys": [
+          "blue_key"
+        ],
+        "carrying": null,
+        "goal": [
+          4,
+          4
+        ],
+        "items": [
+          {
+            "pos": [
+              0,
+              4
+            ],
+            "name": "red_key"
+          },
+          {
+            "pos": [
+              4,
+              0
+            ],
+            "name": "parcel"
+          }
+        ],
+        "doors": [
+          {
+            "pos": [
+              0,
+              3
+            ],
+            "colour": "blue",
+            "open": true
+          },
+          {
+            "pos": [
+              4,
+              3
+            ],
+            "colour": "red",
+            "open": false
+          }
+        ],
+        "walls": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            3,
+            3
+          ]
+        ]
+      },
+      "execution_id": "77e1b186-92e2-4bda-a3f5-001c31f5856f"
+    },
+    {
+      "id": "0fc14314-3bf0-46dd-861d-82e51ff4a1e8",
+      "sender": "planner",
+      "receiver": "actor",
+      "timestamp": "2026-12-24T04:44:07.607620+00:00",
+      "type": "instruction",
+      "content": {
+        "action": "move down",
+        "sub_goal": "collect parcel",
+        "energy_seen": 29
+      },
+      "execution_id": "77e1b186-92e2-4bda-a3f5-001c31f5856f"
+    },
+    {
+      "id": "d769c8e7-f273-4349-8703-293b38a88630",
+      "sender": "actor",
+      "receiver": "planner",
+      "timestamp": "2026-12-24T04:44:07.607637+00:00",
+      "type": "action_result",
+      "content": {
+        "action": "move down",
+        "ok": true,
+        "message": "at (2, 3)"
+      },
+      "execution_id": "77e1b186-92e2-4bda-a3f5-001c31f5856f"
+    },
+    {
+      "id": "e0780c5d-49fb-4046-b058-a7c70b87e420",
+      "sender": "scout",
+      "receiver": "planner",
+      "timestamp": "2026-12-24T04:44:07.607646+00:00",
+      "type": "observation",
+      "content": {
+        "ok": true,
+        "step": 6,
+        "position": [
+          2,
+          3
+        ],
+        "energy": 28,
+        "keys": [
+          "blue_key"
+        ],
+        "carrying": null,
+        "goal": [
+          4,
+          4
+        ],
+        "items": [
+          {
+            "pos": [
+              0,
+              4
+            ],
+            "name": "red_key"
+          },
+          {
+            "pos": [
+              4,
+              0
+            ],
+            "name": "parcel"
+          }
+        ],
+        "doors": [
+          {
+            "pos": [
+              0,
+              3
+            ],
+            "colour": "blue",
+            "open": true
+          },
+          {
+            "pos": [
+              4,
+              3
+            ],
+            "colour": "red",
+            "open": false
+          }
+        ],
+        "walls": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            3,
+            3
+          ]
+        ]
+      },
+      "execution_id": "77e1b186-92e2-4bda-a3f5-001c31f5856f"
+    },
+    {
+      "id": "d1bcc4fd-dfef-4f17-af88-b941905ab0a2",
+      "sender": "planner",
+      "receiver": "actor",
+      "timestamp": "2026-12-24T04:44:07.607948+00:00",
+      "type": "instruction",
+      "content": {
+        "action": "move left",
+        "sub_goal": "collect parcel",
+        "energy_seen": 28
+      },
+      "execution_id": "77e1b186-92e2-4bda-a3f5-001c31f5856f"
+    },
+    {
+      "id": "6a3d5245-4300-4d00-ae7c-b6d1122a27f8",
+      "sender": "actor",
+      "receiver": "planner",
+      "timestamp": "2026-12-24T04:44:07.607963+00:00",
+      "type": "action_result",
+      "content": {
+        "action": "move left",
+        "ok": true,
+        "message": "at (1, 3)"
+      },
+      "execution_id": "77e1b186-92e2-4bda-a3f5-001c31f5856f"
+    },
+    {
+      "id": "62713811-27df-40ab-9b08-0a60fd8aaec5",
+      "sender": "scout",
+      "receiver": "planner",
+      "timestamp": "2026-12-24T04:44:07.607973+00:00",
+      "type": "observation",
+      "content": {
+        "ok": true,
+        "step": 7,
+        "position": [
+          1,
+          3
+        ],
+        "energy": 27,
+        "keys": [
+          "blue_key"
+        ],
+        "carrying": null,
+        "goal": [
+          4,
+          4
+        ],
+        "items": [
+          {
+            "pos": [
+              0,
+              4
+            ],
+            "name": "red_key"
+          },
+          {
+            "pos": [
+              4,
+              0
+            ],
+            "name": "parcel"
+          }
+        ],
+        "doors": [
+          {
+            "pos": [
+              0,
+              3
+            ],
+            "colour": "blue",
+            "open": true
+          },
+          {
+            "pos": [
+              4,
+              3
+            ],
+            "colour": "red",
+            "open": false
+          }
+        ],
+        "walls": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            3,
+            3
+          ]
+        ]
+      },
+      "execution_id": "77e1b186-92e2-4bda-a3f5-001c31f5856f"
+    },
+    {
+      "id": "f395df7b-8755-458d-8434-de7c13655966",
+      "sender": "planner",
+      "receiver": "actor",
+      "timestamp": "2026-12-24T04:44:07.608307+00:00",
+      "type": "instruction",
+      "content": {
+        "action": "move left",
+        "sub_goal": "collect parcel",
+        "energy_seen": 27
+      },
+      "execution_id": "77e1b186-92e2-4bda-a3f5-001c31f5856f"
+    },
+    {
+      "id": "8e204152-54ed-47c5-a087-b82d03b38265",
+      "sender": "actor",
+      "receiver": "planner",
+      "timestamp": "2026-12-24T04:44:07.608325+00:00",
+      "type": "action_result",
+      "content": {
+        "action": "move left",
+        "ok": true,
+        "message": "at (0, 3)"
+      },
+      "execution_id": "77e1b186-92e2-4bda-a3f5-001c31f5856f"
+    },
+    {
+      "id": "ea54083b-db3a-4fbb-822e-83470e7aaa7a",
+      "sender": "scout",
+      "receiver": "planner",
+      "timestamp": "2026-12-24T04:44:07.608336+00:00",
+      "type": "observation",
+      "content": {
+        "ok": true,
+        "step": 8,
+        "position": [
+          0,
+          3
+        ],
+        "energy": 26,
+        "keys": [
+          "blue_key"
+        ],
+        "carrying": null,
+        "goal": [
+          4,
+          4
+        ],
+        "items": [
+          {
+            "pos": [
+              0,
+              4
+            ],
+            "name": "red_key"
+          },
+          {
+            "pos": [
+              4,
+              0
+            ],
+            "name": "parcel"
+          }
+        ],
+        "doors": [
+          {
+            "pos": [
+              0,
+              3
+            ],
+            "colour": "blue",
+            "open": true
+          },
+          {
+            "pos": [
+              4,
+              3
+            ],
+            "colour": "red",
+            "open": false
+          }
+        ],
+        "walls": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            3,
+            3
+          ]
+        ]
+      },
+      "execution_id": "77e1b186-92e2-4bda-a3f5-001c31f5856f"
+    },
+    {
+      "id": "e3cc0c2a-516b-467a-bf7e-91c38af8c981",
+      "sender": "planner",
+      "receiver": "actor",
+      "timestamp": "2026-12-24T04:44:07.608654+00:00",
+      "type": "instruction",
+      "content": {
+        "action": "move down",
+        "sub_goal": "collect parcel",
+        "energy_seen": 26
+      },
+      "execution_id": "77e1b186-92e2-4bda-a3f5-001c31f5856f"
+    },
+    {
+      "id": "1dbaf9b1-e657-4a0a-a846-4fbeba40f907",
+      "sender": "actor",
+      "receiver": "planner",
+      "timestamp": "2026-12-24T04:44:07.608670+00:00",
+      "type": "action_result",
+      "content": {
+        "action": "move down",
+        "ok": true,
+        "message": "at (0, 4)"
+      },
+      "execution_id": "77e1b186-92e2-4bda-a3f5-001c31f5856f"
+    },
+    {
+      "id": "5fab3643-37a8-4384-8252-98a5cb4106a5",
+      "sender": "scout",
+      "receiver": "planner",
+      "timestamp": "2026-12-24T04:44:07.608681+00:00",
+      "type": "observation",
+      "content": {
+        "ok": true,
+        "step": 9,
+        "position": [
+          0,
+          4
+        ],
+        "energy": 25,
+        "keys": [
+          "blue_key"
+        ],
+        "carrying": null,
+        "goal": [
+          4,
+          4
+        ],
+        "items": [
+          {
+            "pos": [
+              0,
+              4
+            ],
+            "name": "red_key"
+          },
+          {
+            "pos": [
+              4,
+              0
+            ],
+            "name": "parcel"
+          }
+        ],
+        "doors": [
+          {
+            "pos": [
+              0,
+              3
+            ],
+            "colour": "blue",
+            "open": true
+          },
+          {
+            "pos": [
+              4,
+              3
+            ],
+            "colour": "red",
+            "open": false
+          }
+        ],
+        "walls": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            3,
+            3
+          ]
+        ]
+      },
+      "execution_id": "77e1b186-92e2-4bda-a3f5-001c31f5856f"
+    },
+    {
+      "id": "3c97dc96-3b0d-4834-8ddc-6c1dd5e6f2a4",
+      "sender": "planner",
+      "receiver": "actor",
+      "timestamp": "2026-12-24T04:44:07.608958+00:00",
+      "type": "instruction",
+      "content": {
+        "action": "pick",
+        "sub_goal": "collect parcel",
+        "energy_seen": 25
+      },
+      "execution_id": "77e1b186-92e2-4bda-a3f5-001c31f5856f"
+    },
+    {
+      "id": "06a83e8f-b7e9-4796-929e-e3a29cf1118f",
+      "sender": "actor",
+      "receiver": "planner",
+      "timestamp": "2026-12-24T04:44:07.608973+00:00",
+      "type": "action_result",
+      "content": {
+        "action": "pick",
+        "ok": true,
+        "message": "picked red_key"
+      },
+      "execution_id": "77e1b186-92e2-4bda-a3f5-001c31f5856f"
+    },
+    {
+      "id": "1bdbe430-bd52-411c-8f21-f114fdbff58a",
+      "sender": "scout",
+      "receiver": "planner",
+      "timestamp": "2026-12-24T04:44:07.608984+00:00",
+      "type": "observation",
+      "content": {
+        "ok": true,
+        "step": 10,
+        "position": [
+          0,
+          4
+        ],
+        "energy": 24,
+        "keys": [
+          "blue_key",
+          "red_key"
+        ],
+        "carrying": null,
+        "goal": [
+          4,
+          4
+        ],
+        "items": [
+          {
+            "pos": [
+              4,
+              0
+            ],
+            "name": "parcel"
+          }
+        ],
+        "doors": [
+          {
+            "pos": [
+              0,
+              3
+            ],
+            "colour": "blue",
+            "open": true
+          },
+          {
+            "pos": [
+              4,
+              3
+            ],
+            "colour": "red",
+            "open": true
+          }
+        ],
+        "walls": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            3,
+            3
+          ]
+        ]
+      },
+      "execution_id": "77e1b186-92e2-4bda-a3f5-001c31f5856f"
+    },
+    {
+      "id": "39a2e445-3ea1-490f-a41e-552b88e47766",
+      "sender": "planner",
+      "receiver": "actor",
+      "timestamp": "2026-12-24T04:44:07.609155+00:00",
+      "type": "instruction",
+      "content": {
+        "action": "move up",
+        "sub_goal": "collect parcel",
+        "energy_seen": 24
+      },
+      "execution_id": "77e1b186-92e2-4bda-a3f5-001c31f5856f"
+    },
+    {
+      "id": "29d21ead-84be-4538-a47a-a0f8ad614ea3",
+      "sender": "actor",
+      "receiver": "planner",
+      "timestamp": "2026-12-24T04:44:07.609172+00:00",
+      "type": "action_result",
+      "content": {
+        "action": "move up",
+        "ok": true,
+        "message": "at (0, 3)"
+      },
+      "execution_id": "77e1b186-92e2-4bda-a3f5-001c31f5856f"
+    },
+    {
+      "id": "11953d1c-db70-45c7-8e34-9b7784760826",
+      "sender": "scout",
+      "receiver": "planner",
+      "timestamp": "2026-12-24T04:44:07.609182+00:00",
+      "type": "observation",
+      "content": {
+        "ok": true,
+        "step": 11,
+        "position": [
+          0,
+          3
+        ],
+        "energy": 23,
+        "keys": [
+          "blue_key",
+          "red_key"
+        ],
+        "carrying": null,
+        "goal": [
+          4,
+          4
+        ],
+        "items": [
+          {
+            "pos": [
+              4,
+              0
+            ],
+            "name": "parcel"
+          }
+        ],
+        "doors": [
+          {
+            "pos": [
+              0,
+              3
+            ],
+            "colour": "blue",
+            "open": true
+          },
+          {
+            "pos": [
+              4,
+              3
+            ],
+            "colour": "red",
+            "open": true
+          }
+        ],
+        "walls": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            3,
+            3
+          ]
+        ]
+      },
+      "execution_id": "77e1b186-92e2-4bda-a3f5-001c31f5856f"
+    },
+    {
+      "id": "b90fda6c-f7d8-4d0b-b4bd-19acbf45ea63",
+      "sender": "planner",
+      "receiver": "actor",
+      "timestamp": "2026-12-24T04:44:07.609329+00:00",
+      "type": "instruction",
+      "content": {
+        "action": "move up",
+        "sub_goal": "collect parcel",
+        "energy_seen": 23
+      },
+      "execution_id": "77e1b186-92e2-4bda-a3f5-001c31f5856f"
+    },
+    {
+      "id": "cef747c7-b01a-4aa7-b334-6c769407ecb9",
+      "sender": "actor",
+      "receiver": "planner",
+      "timestamp": "2026-12-24T04:44:07.609343+00:00",
+      "type": "action_result",
+      "content": {
+        "action": "move up",
+        "ok": true,
+        "message": "at (0, 2)"
+      },
+      "execution_id": "77e1b186-92e2-4bda-a3f5-001c31f5856f"
+    },
+    {
+      "id": "0facab52-4e55-467d-92cf-4b8897d9b2aa",
+      "sender": "scout",
+      "receiver": "planner",
+      "timestamp": "2026-12-24T04:44:07.609352+00:00",
+      "type": "observation",
+      "content": {
+        "ok": true,
+        "step": 12,
+        "position": [
+          0,
+          2
+        ],
+        "energy": 22,
+        "keys": [
+          "blue_key",
+          "red_key"
+        ],
+        "carrying": null,
+        "goal": [
+          4,
+          4
+        ],
+        "items": [
+          {
+            "pos": [
+              4,
+              0
+            ],
+            "name": "parcel"
+          }
+        ],
+        "doors": [
+          {
+            "pos": [
+              0,
+              3
+            ],
+            "colour": "blue",
+            "open": true
+          },
+          {
+            "pos": [
+              4,
+              3
+            ],
+            "colour": "red",
+            "open": true
+          }
+        ],
+        "walls": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            3,
+            3
+          ]
+        ]
+      },
+      "execution_id": "77e1b186-92e2-4bda-a3f5-001c31f5856f"
+    },
+    {
+      "id": "47b8216c-8f55-487f-9f07-16420286f449",
+      "sender": "planner",
+      "receiver": "actor",
+      "timestamp": "2026-12-24T04:44:07.609500+00:00",
+      "type": "instruction",
+      "content": {
+        "action": "move up",
+        "sub_goal": "collect parcel",
+        "energy_seen": 22
+      },
+      "execution_id": "77e1b186-92e2-4bda-a3f5-001c31f5856f"
+    },
+    {
+      "id": "49c3e6eb-6827-42bd-8a01-8c7b6fd5c390",
+      "sender": "actor",
+      "receiver": "planner",
+      "timestamp": "2026-12-24T04:44:07.609516+00:00",
+      "type": "action_result",
+      "content": {
+        "action": "move up",
+        "ok": true,
+        "message": "at (0, 1)"
+      },
+      "execution_id": "77e1b186-92e2-4bda-a3f5-001c31f5856f"
+    },
+    {
+      "id": "e8fc45d3-3ff3-4467-acfb-cfa8fb8acf16",
+      "sender": "scout",
+      "receiver": "planner",
+      "timestamp": "2026-12-24T04:44:07.609525+00:00",
+      "type": "observation",
+      "content": {
+        "ok": true,
+        "step": 13,
+        "position": [
+          0,
+          1
+        ],
+        "energy": 21,
+        "keys": [
+          "blue_key",
+          "red_key"
+        ],
+        "carrying": null,
+        "goal": [
+          4,
+          4
+        ],
+        "items": [
+          {
+            "pos": [
+              4,
+              0
+            ],
+            "name": "parcel"
+          }
+        ],
+        "doors": [
+          {
+            "pos": [
+              0,
+              3
+            ],
+            "colour": "blue",
+            "open": true
+          },
+          {
+            "pos": [
+              4,
+              3
+            ],
+            "colour": "red",
+            "open": true
+          }
+        ],
+        "walls": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            3,
+            3
+          ]
+        ]
+      },
+      "execution_id": "77e1b186-92e2-4bda-a3f5-001c31f5856f"
+    },
+    {
+      "id": "547b5e05-15d3-44f1-bea1-9083531f7e54",
+      "sender": "planner",
+      "receiver": "actor",
+      "timestamp": "2026-12-24T04:44:07.609668+00:00",
+      "type": "instruction",
+      "content": {
+        "action": "move up",
+        "sub_goal": "collect parcel",
+        "energy_seen": 21
+      },
+      "execution_id": "77e1b186-92e2-4bda-a3f5-001c31f5856f"
+    },
+    {
+      "id": "5618c894-bebf-4ac1-86ca-f7a41e3fecd0",
+      "sender": "actor",
+      "receiver": "planner",
+      "timestamp": "2026-12-24T04:44:07.609682+00:00",
+      "type": "action_result",
+      "content": {
+        "action": "move up",
+        "ok": true,
+        "message": "at (0, 0)"
+      },
+      "execution_id": "77e1b186-92e2-4bda-a3f5-001c31f5856f"
+    },
+    {
+      "id": "f535b528-e4a1-43a4-8cde-267edabf5589",
+      "sender": "scout",
+      "receiver": "planner",
+      "timestamp": "2026-12-24T04:44:07.609690+00:00",
+      "type": "observation",
+      "content": {
+        "ok": true,
+        "step": 14,
+        "position": [
+          0,
+          0
+        ],
+        "energy": 20,
+        "keys": [
+          "blue_key",
+          "red_key"
+        ],
+        "carrying": null,
+        "goal": [
+          4,
+          4
+        ],
+        "items": [
+          {
+            "pos": [
+              4,
+              0
+            ],
+            "name": "parcel"
+          }
+        ],
+        "doors": [
+          {
+            "pos": [
+              0,
+              3
+            ],
+            "colour": "blue",
+            "open": true
+          },
+          {
+            "pos": [
+              4,
+              3
+            ],
+            "colour": "red",
+            "open": true
+          }
+        ],
+        "walls": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            3,
+            3
+          ]
+        ]
+      },
+      "execution_id": "77e1b186-92e2-4bda-a3f5-001c31f5856f"
+    },
+    {
+      "id": "58179965-5a04-44ef-b48f-452e0876bf83",
+      "sender": "planner",
+      "receiver": "actor",
+      "timestamp": "2026-12-24T04:44:07.609831+00:00",
+      "type": "instruction",
+      "content": {
+        "action": "move right",
+        "sub_goal": "collect parcel",
+        "energy_seen": 20
+      },
+      "execution_id": "77e1b186-92e2-4bda-a3f5-001c31f5856f"
+    },
+    {
+      "id": "da5c6938-90fa-4080-8f59-27e2cb186d46",
+      "sender": "actor",
+      "receiver": "planner",
+      "timestamp": "2026-12-24T04:44:07.609845+00:00",
+      "type": "action_result",
+      "content": {
+        "action": "move right",
+        "ok": true,
+        "message": "at (1, 0)"
+      },
+      "execution_id": "77e1b186-92e2-4bda-a3f5-001c31f5856f"
+    },
+    {
+      "id": "196afa72-7660-45ef-8ef6-5a7e0fadf69e",
+      "sender": "scout",
+      "receiver": "planner",
+      "timestamp": "2026-12-24T04:44:07.609855+00:00",
+      "type": "observation",
+      "content": {
+        "ok": true,
+        "step": 15,
+        "position": [
+          1,
+          0
+        ],
+        "energy": 19,
+        "keys": [
+          "blue_key",
+          "red_key"
+        ],
+        "carrying": null,
+        "goal": [
+          4,
+          4
+        ],
+        "items": [
+          {
+            "pos": [
+              4,
+              0
+            ],
+            "name": "parcel"
+          }
+        ],
+        "doors": [
+          {
+            "pos": [
+              0,
+              3
+            ],
+            "colour": "blue",
+            "open": true
+          },
+          {
+            "pos": [
+              4,
+              3
+            ],
+            "colour": "red",
+            "open": true
+          }
+        ],
+        "walls": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            3,
+            3
+          ]
+        ]
+      },
+      "execution_id": "77e1b186-92e2-4bda-a3f5-001c31f5856f"
+    },
+    {
+      "id": "143df3e9-cd0d-4e38-a183-f2045fd406e7",
+      "sender": "planner",
+      "receiver": "actor",
+      "timestamp": "2026-12-24T04:44:07.609997+00:00",
+      "type": "instruction",
+      "content": {
+        "action": "move right",
+        "sub_goal": "collect parcel",
+        "energy_seen": 19
+      },
+      "execution_id": "77e1b186-92e2-4bda-a3f5-001c31f5856f"
+    },
+    {
+      "id": "d1fa2d95-8de2-4bd9-8e12-f693590a04ab",
+      "sender": "actor",
+      "receiver": "planner",
+      "timestamp": "2026-12-24T04:44:07.610010+00:00",
+      "type": "action_result",
+      "content": {
+        "action": "move right",
+        "ok": true,
+        "message": "at (2, 0)"
+      },
+      "execution_id": "77e1b186-92e2-4bda-a3f5-001c31f5856f"
+    },
+    {
+      "id": "92c8a624-de43-4da4-8e36-422e31a1b7a5",
+      "sender": "scout",
+      "receiver": "planner",
+      "timestamp": "2026-12-24T04:44:07.610020+00:00",
+      "type": "observation",
+      "content": {
+        "ok": true,
+        "step": 16,
+        "position": [
+          2,
+          0
+        ],
+        "energy": 18,
+        "keys": [
+          "blue_key",
+          "red_key"
+        ],
+        "carrying": null,
+        "goal": [
+          4,
+          4
+        ],
+        "items": [
+          {
+            "pos": [
+              4,
+              0
+            ],
+            "name": "parcel"
+          }
+        ],
+        "doors": [
+          {
+            "pos": [
+              0,
+              3
+            ],
+            "colour": "blue",
+            "open": true
+          },
+          {
+            "pos": [
+              4,
+              3
+            ],
+            "colour": "red",
+            "open": true
+          }
+        ],
+        "walls": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            3,
+            3
+          ]
+        ]
+      },
+      "execution_id": "77e1b186-92e2-4bda-a3f5-001c31f5856f"
+    },
+    {
+      "id": "1c2e7a0a-3104-4602-8f5d-4d22f0b5db81",
+      "sender": "planner",
+      "receiver": "actor",
+      "timestamp": "2026-12-24T04:44:07.610188+00:00",
+      "type": "instruction",
+      "content": {
+        "action": "move right",
+        "sub_goal": "collect parcel",
+        "energy_seen": 18
+      },
+      "execution_id": "77e1b186-92e2-4bda-a3f5-001c31f5856f"
+    },
+    {
+      "id": "67688f46-6a8b-4374-83f2-fc51daa073af",
+      "sender": "actor",
+      "receiver": "planner",
+      "timestamp": "2026-12-24T04:44:07.610205+00:00",
+      "type": "action_result",
+      "content": {
+        "action": "move right",
+        "ok": true,
+        "message": "at (3, 0)"
+      },
+      "execution_id": "77e1b186-92e2-4bda-a3f5-001c31f5856f"
+    },
+    {
+      "id": "a1dfb07f-dba3-4fbc-b877-e32e9197b90f",
+      "sender": "scout",
+      "receiver": "planner",
+      "timestamp": "2026-12-24T04:44:07.610214+00:00",
+      "type": "observation",
+      "content": {
+        "ok": true,
+        "step": 17,
+        "position": [
+          3,
+          0
+        ],
+        "energy": 17,
+        "keys": [
+          "blue_key",
+          "red_key"
+        ],
+        "carrying": null,
+        "goal": [
+          4,
+          4
+        ],
+        "items": [
+          {
+            "pos": [
+              4,
+              0
+            ],
+            "name": "parcel"
+          }
+        ],
+        "doors": [
+          {
+            "pos": [
+              0,
+              3
+            ],
+            "colour": "blue",
+            "open": true
+          },
+          {
+            "pos": [
+              4,
+              3
+            ],
+            "colour": "red",
+            "open": true
+          }
+        ],
+        "walls": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            3,
+            3
+          ]
+        ]
+      },
+      "execution_id": "77e1b186-92e2-4bda-a3f5-001c31f5856f"
+    },
+    {
+      "id": "db87863b-a8cf-406d-9e43-33c62b88ca9b",
+      "sender": "planner",
+      "receiver": "actor",
+      "timestamp": "2026-12-24T04:44:07.610361+00:00",
+      "type": "instruction",
+      "content": {
+        "action": "move right",
+        "sub_goal": "collect parcel",
+        "energy_seen": 17
+      },
+      "execution_id": "77e1b186-92e2-4bda-a3f5-001c31f5856f"
+    },
+    {
+      "id": "46ac6823-3ce2-4822-986f-fbdf0dc0f794",
+      "sender": "actor",
+      "receiver": "planner",
+      "timestamp": "2026-12-24T04:44:07.610375+00:00",
+      "type": "action_result",
+      "content": {
+        "action": "move right",
+        "ok": true,
+        "message": "at (4, 0)"
+      },
+      "execution_id": "77e1b186-92e2-4bda-a3f5-001c31f5856f"
+    },
+    {
+      "id": "e7926d78-a9d1-47cd-8f50-dc113e249cac",
+      "sender": "scout",
+      "receiver": "planner",
+      "timestamp": "2026-12-24T04:44:07.610386+00:00",
+      "type": "observation",
+      "content": {
+        "ok": true,
+        "step": 18,
+        "position": [
+          4,
+          0
+        ],
+        "energy": 16,
+        "keys": [
+          "blue_key",
+          "red_key"
+        ],
+        "carrying": null,
+        "goal": [
+          4,
+          4
+        ],
+        "items": [
+          {
+            "pos": [
+              4,
+              0
+            ],
+            "name": "parcel"
+          }
+        ],
+        "doors": [
+          {
+            "pos": [
+              0,
+              3
+            ],
+            "colour": "blue",
+            "open": true
+          },
+          {
+            "pos": [
+              4,
+              3
+            ],
+            "colour": "red",
+            "open": true
+          }
+        ],
+        "walls": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            3,
+            3
+          ]
+        ]
+      },
+      "execution_id": "77e1b186-92e2-4bda-a3f5-001c31f5856f"
+    },
+    {
+      "id": "be23cb74-4d87-467a-9c0a-24da25edf4e0",
+      "sender": "planner",
+      "receiver": "actor",
+      "timestamp": "2026-12-24T04:44:07.610531+00:00",
+      "type": "instruction",
+      "content": {
+        "action": "pick",
+        "sub_goal": "collect parcel",
+        "energy_seen": 16
+      },
+      "execution_id": "77e1b186-92e2-4bda-a3f5-001c31f5856f"
+    },
+    {
+      "id": "725ca2d1-5d1c-4f10-8eb3-eba9ac09b8cc",
+      "sender": "actor",
+      "receiver": "planner",
+      "timestamp": "2026-12-24T04:44:07.610546+00:00",
+      "type": "action_result",
+      "content": {
+        "action": "pick",
+        "ok": true,
+        "message": "picked parcel"
+      },
+      "execution_id": "77e1b186-92e2-4bda-a3f5-001c31f5856f"
+    },
+    {
+      "id": "f65fc133-1a24-49ca-ae57-1c8567825abe",
+      "sender": "scout",
+      "receiver": "planner",
+      "timestamp": "2026-12-24T04:44:07.610556+00:00",
+      "type": "observation",
+      "content": {
+        "ok": true,
+        "step": 19,
+        "position": [
+          4,
+          0
+        ],
+        "energy": 15,
+        "keys": [
+          "blue_key",
+          "red_key"
+        ],
+        "carrying": "parcel",
+        "goal": [
+          4,
+          4
+        ],
+        "items": [],
+        "doors": [
+          {
+            "pos": [
+              0,
+              3
+            ],
+            "colour": "blue",
+            "open": true
+          },
+          {
+            "pos": [
+              4,
+              3
+            ],
+            "colour": "red",
+            "open": true
+          }
+        ],
+        "walls": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            3,
+            3
+          ]
+        ]
+      },
+      "execution_id": "77e1b186-92e2-4bda-a3f5-001c31f5856f"
+    },
+    {
+      "id": "4838fe5f-ce1b-4f60-bd5b-3ae34a8967f5",
+      "sender": "planner",
+      "receiver": "actor",
+      "timestamp": "2026-12-24T04:44:07.610625+00:00",
+      "type": "instruction",
+      "content": {
+        "action": "move down",
+        "sub_goal": "deliver to [4, 4]",
+        "energy_seen": 15
+      },
+      "execution_id": "77e1b186-92e2-4bda-a3f5-001c31f5856f"
+    },
+    {
+      "id": "b76a473a-5fa6-43c0-baae-dbaa0749b12e",
+      "sender": "actor",
+      "receiver": "planner",
+      "timestamp": "2026-12-24T04:44:07.610638+00:00",
+      "type": "action_result",
+      "content": {
+        "action": "move down",
+        "ok": true,
+        "message": "at (4, 1)"
+      },
+      "execution_id": "77e1b186-92e2-4bda-a3f5-001c31f5856f"
+    },
+    {
+      "id": "6bdaa586-5e87-4e8c-a80d-8fae5f873ffb",
+      "sender": "scout",
+      "receiver": "planner",
+      "timestamp": "2026-12-24T04:44:07.610647+00:00",
+      "type": "observation",
+      "content": {
+        "ok": true,
+        "step": 20,
+        "position": [
+          4,
+          1
+        ],
+        "energy": 14,
+        "keys": [
+          "blue_key",
+          "red_key"
+        ],
+        "carrying": "parcel",
+        "goal": [
+          4,
+          4
+        ],
+        "items": [],
+        "doors": [
+          {
+            "pos": [
+              0,
+              3
+            ],
+            "colour": "blue",
+            "open": true
+          },
+          {
+            "pos": [
+              4,
+              3
+            ],
+            "colour": "red",
+            "open": true
+          }
+        ],
+        "walls": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            3,
+            3
+          ]
+        ]
+      },
+      "execution_id": "77e1b186-92e2-4bda-a3f5-001c31f5856f"
+    },
+    {
+      "id": "83ffb21f-8681-4a22-9561-36f557b60460",
+      "sender": "planner",
+      "receiver": "actor",
+      "timestamp": "2026-12-24T04:44:07.610708+00:00",
+      "type": "instruction",
+      "content": {
+        "action": "move down",
+        "sub_goal": "deliver to [4, 4]",
+        "energy_seen": 14
+      },
+      "execution_id": "77e1b186-92e2-4bda-a3f5-001c31f5856f"
+    },
+    {
+      "id": "b9d92041-c3a7-40be-8480-2f0bb55cb54a",
+      "sender": "actor",
+      "receiver": "planner",
+      "timestamp": "2026-12-24T04:44:07.610721+00:00",
+      "type": "action_result",
+      "content": {
+        "action": "move down",
+        "ok": true,
+        "message": "at (4, 2)"
+      },
+      "execution_id": "77e1b186-92e2-4bda-a3f5-001c31f5856f"
+    },
+    {
+      "id": "851acd84-aef1-4391-a550-48c2d0c168a6",
+      "sender": "scout",
+      "receiver": "planner",
+      "timestamp": "2026-12-24T04:44:07.610730+00:00",
+      "type": "observation",
+      "content": {
+        "ok": true,
+        "step": 21,
+        "position": [
+          4,
+          2
+        ],
+        "energy": 13,
+        "keys": [
+          "blue_key",
+          "red_key"
+        ],
+        "carrying": "parcel",
+        "goal": [
+          4,
+          4
+        ],
+        "items": [],
+        "doors": [
+          {
+            "pos": [
+              0,
+              3
+            ],
+            "colour": "blue",
+            "open": true
+          },
+          {
+            "pos": [
+              4,
+              3
+            ],
+            "colour": "red",
+            "open": true
+          }
+        ],
+        "walls": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            3,
+            3
+          ]
+        ]
+      },
+      "execution_id": "77e1b186-92e2-4bda-a3f5-001c31f5856f"
+    },
+    {
+      "id": "e85e9f5f-74db-48d6-873a-3f4c88a93004",
+      "sender": "planner",
+      "receiver": "actor",
+      "timestamp": "2026-12-24T04:44:07.610780+00:00",
+      "type": "instruction",
+      "content": {
+        "action": "move down",
+        "sub_goal": "deliver to [4, 4]",
+        "energy_seen": 13
+      },
+      "execution_id": "77e1b186-92e2-4bda-a3f5-001c31f5856f"
+    },
+    {
+      "id": "30892835-9583-4ed9-b173-40877bf41c98",
+      "sender": "actor",
+      "receiver": "planner",
+      "timestamp": "2026-12-24T04:44:07.610794+00:00",
+      "type": "action_result",
+      "content": {
+        "action": "move down",
+        "ok": true,
+        "message": "at (4, 3)"
+      },
+      "execution_id": "77e1b186-92e2-4bda-a3f5-001c31f5856f"
+    },
+    {
+      "id": "b871808e-72c5-4a7c-9bf3-90bc18f0d703",
+      "sender": "scout",
+      "receiver": "planner",
+      "timestamp": "2026-12-24T04:44:07.610802+00:00",
+      "type": "observation",
+      "content": {
+        "ok": true,
+        "step": 22,
+        "position": [
+          4,
+          3
+        ],
+        "energy": 12,
+        "keys": [
+          "blue_key",
+          "red_key"
+        ],
+        "carrying": "parcel",
+        "goal": [
+          4,
+          4
+        ],
+        "items": [],
+        "doors": [
+          {
+            "pos": [
+              0,
+              3
+            ],
+            "colour": "blue",
+            "open": true
+          },
+          {
+            "pos": [
+              4,
+              3
+            ],
+            "colour": "red",
+            "open": true
+          }
+        ],
+        "walls": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            3,
+            3
+          ]
+        ]
+      },
+      "execution_id": "77e1b186-92e2-4bda-a3f5-001c31f5856f"
+    },
+    {
+      "id": "4fb268ef-a1a4-42d5-a485-1e9837d6ea44",
+      "sender": "planner",
+      "receiver": "actor",
+      "timestamp": "2026-12-24T04:44:07.610838+00:00",
+      "type": "instruction",
+      "content": {
+        "action": "move down",
+        "sub_goal": "deliver to [4, 4]",
+        "energy_seen": 12
+      },
+      "execution_id": "77e1b186-92e2-4bda-a3f5-001c31f5856f"
+    },
+    {
+      "id": "0401fddb-5d2c-4872-a7c1-2e06ab2e77b0",
+      "sender": "actor",
+      "receiver": "planner",
+      "timestamp": "2026-12-24T04:44:07.610851+00:00",
+      "type": "action_result",
+      "content": {
+        "action": "move down",
+        "ok": true,
+        "message": "at (4, 4)"
+      },
+      "execution_id": "77e1b186-92e2-4bda-a3f5-001c31f5856f"
+    },
+    {
+      "id": "a2dd50b9-65df-4778-956a-8a0469367535",
+      "sender": "scout",
+      "receiver": "planner",
+      "timestamp": "2026-12-24T04:44:07.610859+00:00",
+      "type": "observation",
+      "content": {
+        "ok": true,
+        "step": 23,
+        "position": [
+          4,
+          4
+        ],
+        "energy": 11,
+        "keys": [
+          "blue_key",
+          "red_key"
+        ],
+        "carrying": "parcel",
+        "goal": [
+          4,
+          4
+        ],
+        "items": [],
+        "doors": [
+          {
+            "pos": [
+              0,
+              3
+            ],
+            "colour": "blue",
+            "open": true
+          },
+          {
+            "pos": [
+              4,
+              3
+            ],
+            "colour": "red",
+            "open": true
+          }
+        ],
+        "walls": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            3,
+            3
+          ]
+        ]
+      },
+      "execution_id": "77e1b186-92e2-4bda-a3f5-001c31f5856f"
+    },
+    {
+      "id": "944a67c0-1525-4fec-819d-087b47cab4b2",
+      "sender": "planner",
+      "receiver": "actor",
+      "timestamp": "2026-12-24T04:44:07.610887+00:00",
+      "type": "instruction",
+      "content": {
+        "action": "drop",
+        "sub_goal": "deliver to [4, 4]",
+        "energy_seen": 11
+      },
+      "execution_id": "77e1b186-92e2-4bda-a3f5-001c31f5856f"
+    },
+    {
+      "id": "35ad9b40-3ddd-4bbb-b7b0-9b223778db99",
+      "sender": "actor",
+      "receiver": "planner",
+      "timestamp": "2026-12-24T04:44:07.610900+00:00",
+      "type": "action_result",
+      "content": {
+        "action": "drop",
+        "ok": true,
+        "message": "DELIVERED"
+      },
+      "execution_id": "77e1b186-92e2-4bda-a3f5-001c31f5856f"
+    }
+  ],
+  "fault_events": [],
+  "usage": [
+    {
+      "role": "planner",
+      "planner": "offline",
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "prompt_chars": 775
+    },
+    {
+      "role": "planner",
+      "planner": "offline",
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "prompt_chars": 775
+    },
+    {
+      "role": "planner",
+      "planner": "offline",
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "prompt_chars": 775
+    },
+    {
+      "role": "planner",
+      "planner": "offline",
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "prompt_chars": 775
+    },
+    {
+      "role": "planner",
+      "planner": "offline",
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "prompt_chars": 775
+    },
+    {
+      "role": "planner",
+      "planner": "offline",
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "prompt_chars": 747
+    },
+    {
+      "role": "planner",
+      "planner": "offline",
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "prompt_chars": 747
+    },
+    {
+      "role": "planner",
+      "planner": "offline",
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "prompt_chars": 747
+    },
+    {
+      "role": "planner",
+      "planner": "offline",
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "prompt_chars": 747
+    },
+    {
+      "role": "planner",
+      "planner": "offline",
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "prompt_chars": 747
+    },
+    {
+      "role": "planner",
+      "planner": "offline",
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "prompt_chars": 722
+    },
+    {
+      "role": "planner",
+      "planner": "offline",
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "prompt_chars": 722
+    },
+    {
+      "role": "planner",
+      "planner": "offline",
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "prompt_chars": 722
+    },
+    {
+      "role": "planner",
+      "planner": "offline",
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "prompt_chars": 722
+    },
+    {
+      "role": "planner",
+      "planner": "offline",
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "prompt_chars": 722
+    },
+    {
+      "role": "planner",
+      "planner": "offline",
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "prompt_chars": 722
+    },
+    {
+      "role": "planner",
+      "planner": "offline",
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "prompt_chars": 722
+    },
+    {
+      "role": "planner",
+      "planner": "offline",
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "prompt_chars": 722
+    },
+    {
+      "role": "planner",
+      "planner": "offline",
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "prompt_chars": 722
+    },
+    {
+      "role": "planner",
+      "planner": "offline",
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "prompt_chars": 693
+    },
+    {
+      "role": "planner",
+      "planner": "offline",
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "prompt_chars": 693
+    },
+    {
+      "role": "planner",
+      "planner": "offline",
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "prompt_chars": 693
+    },
+    {
+      "role": "planner",
+      "planner": "offline",
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "prompt_chars": 693
+    },
+    {
+      "role": "planner",
+      "planner": "offline",
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "prompt_chars": 693
+    }
+  ],
+  "rounds": 24,
+  "scenario": "none"
+}

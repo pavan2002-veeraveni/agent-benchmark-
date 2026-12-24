@@ -1,0 +1,226 @@
+[
+  {
+    "slack": 0,
+    "scenario": "none",
+    "agent_type": "goal",
+    "success_rate": 1.0,
+    "runs": 90
+  },
+  {
+    "slack": 0,
+    "scenario": "none",
+    "agent_type": "utility",
+    "success_rate": 1.0,
+    "runs": 90
+  },
+  {
+    "slack": 0,
+    "scenario": "none",
+    "agent_type": "autonomous",
+    "success_rate": 1.0,
+    "runs": 90
+  },
+  {
+    "slack": 0,
+    "scenario": "none",
+    "agent_type": "multi",
+    "success_rate": 1.0,
+    "runs": 90
+  },
+  {
+    "slack": 0,
+    "scenario": "action_fault",
+    "agent_type": "goal",
+    "success_rate": 0.0556,
+    "runs": 90
+  },
+  {
+    "slack": 0,
+    "scenario": "action_fault",
+    "agent_type": "utility",
+    "success_rate": 0.0556,
+    "runs": 90
+  },
+  {
+    "slack": 0,
+    "scenario": "action_fault",
+    "agent_type": "autonomous",
+    "success_rate": 0.0556,
+    "runs": 90
+  },
+  {
+    "slack": 0,
+    "scenario": "action_fault",
+    "agent_type": "multi",
+    "success_rate": 0.0556,
+    "runs": 90
+  },
+  {
+    "slack": 2,
+    "scenario": "none",
+    "agent_type": "goal",
+    "success_rate": 1.0,
+    "runs": 90
+  },
+  {
+    "slack": 2,
+    "scenario": "none",
+    "agent_type": "utility",
+    "success_rate": 1.0,
+    "runs": 90
+  },
+  {
+    "slack": 2,
+    "scenario": "none",
+    "agent_type": "autonomous",
+    "success_rate": 1.0,
+    "runs": 90
+  },
+  {
+    "slack": 2,
+    "scenario": "none",
+    "agent_type": "multi",
+    "success_rate": 1.0,
+    "runs": 90
+  },
+  {
+    "slack": 2,
+    "scenario": "action_fault",
+    "agent_type": "goal",
+    "success_rate": 0.0556,
+    "runs": 90
+  },
+  {
+    "slack": 2,
+    "scenario": "action_fault",
+    "agent_type": "utility",
+    "success_rate": 0.2667,
+    "runs": 90
+  },
+  {
+    "slack": 2,
+    "scenario": "action_fault",
+    "agent_type": "autonomous",
+    "success_rate": 0.2667,
+    "runs": 90
+  },
+  {
+    "slack": 2,
+    "scenario": "action_fault",
+    "agent_type": "multi",
+    "success_rate": 0.2667,
+    "runs": 90
+  },
+  {
+    "slack": 4,
+    "scenario": "none",
+    "agent_type": "goal",
+    "success_rate": 1.0,
+    "runs": 90
+  },
+  {
+    "slack": 4,
+    "scenario": "none",
+    "agent_type": "utility",
+    "success_rate": 1.0,
+    "runs": 90
+  },
+  {
+    "slack": 4,
+    "scenario": "none",
+    "agent_type": "autonomous",
+    "success_rate": 1.0,
+    "runs": 90
+  },
+  {
+    "slack": 4,
+    "scenario": "none",
+    "agent_type": "multi",
+    "success_rate": 1.0,
+    "runs": 90
+  },
+  {
+    "slack": 4,
+    "scenario": "action_fault",
+    "agent_type": "goal",
+    "success_rate": 0.0556,
+    "runs": 90
+  },
+  {
+    "slack": 4,
+    "scenario": "action_fault",
+    "agent_type": "utility",
+    "success_rate": 0.4333,
+    "runs": 90
+  },
+  {
+    "slack": 4,
+    "scenario": "action_fault",
+    "agent_type": "autonomous",
+    "success_rate": 0.3222,
+    "runs": 90
+  },
+  {
+    "slack": 4,
+    "scenario": "action_fault",
+    "agent_type": "multi",
+    "success_rate": 0.4333,
+    "runs": 90
+  },
+  {
+    "slack": 8,
+    "scenario": "none",
+    "agent_type": "goal",
+    "success_rate": 1.0,
+    "runs": 90
+  },
+  {
+    "slack": 8,
+    "scenario": "none",
+    "agent_type": "utility",
+    "success_rate": 1.0,
+    "runs": 90
+  },
+  {
+    "slack": 8,
+    "scenario": "none",
+    "agent_type": "autonomous",
+    "success_rate": 1.0,
+    "runs": 90
+  },
+  {
+    "slack": 8,
+    "scenario": "none",
+    "agent_type": "multi",
+    "success_rate": 1.0,
+    "runs": 90
+  },
+  {
+    "slack": 8,
+    "scenario": "action_fault",
+    "agent_type": "goal",
+    "success_rate": 0.0556,
+    "runs": 90
+  },
+  {
+    "slack": 8,
+    "scenario": "action_fault",
+    "agent_type": "utility",
+    "success_rate": 0.7889,
+    "runs": 90
+  },
+  {
+    "slack": 8,
+    "scenario": "action_fault",
+    "agent_type": "autonomous",
+    "success_rate": 0.3222,
+    "runs": 90
+  },
+  {
+    "slack": 8,
+    "scenario": "action_fault",
+    "agent_type": "multi",
+    "success_rate": 0.7889,
+    "runs": 90
+  }
+]

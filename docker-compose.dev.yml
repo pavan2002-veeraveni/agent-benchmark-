@@ -1,0 +1,11 @@
+# docker compose -f docker-compose.yml -f docker-compose.dev.yml up db backend
+# then run the Vite dev server locally with `npm run dev` in frontend/.
+services:
+  db:
+    ports: ["127.0.0.1:5432:5432"]
+  backend:
+    ports: ["127.0.0.1:8000:8000"]
+    volumes:
+      - ./agent_engine:/srv/agent_engine
+      - ./backend/app:/srv/backend/app
+    command: uvicorn app.main:app --host 0.0.0.0 --port 8000 --reload

@@ -1,0 +1,1798 @@
+{
+  "execution_id": "2fc13a8c-14d7-4328-9109-c76c9fac4cd7",
+  "agent_type": "autonomous",
+  "seed": 3,
+  "trial": 0,
+  "planner_mode": "offline",
+  "fault_config": {
+    "sensor": false,
+    "action": true,
+    "goal_change": false,
+    "after_step": 5,
+    "rate": 0.3
+  },
+  "success": false,
+  "failure_reason": "replan limit reached; last failure: 'move up' -> tool error: action not executed",
+  "blocked_at": null,
+  "steps_taken": 16,
+  "energy_remaining": 18,
+  "replans": 3,
+  "duration_ms": 1.574,
+  "steps": [
+    {
+      "index": 0,
+      "action": "move down",
+      "ok": true,
+      "result": "at (0, 1)",
+      "error_type": null,
+      "energy": 33,
+      "observation": null,
+      "state": {
+        "ok": true,
+        "step": 1,
+        "position": [
+          0,
+          1
+        ],
+        "energy": 33,
+        "keys": [],
+        "carrying": null,
+        "goal": [
+          4,
+          4
+        ],
+        "items": [
+          {
+            "pos": [
+              0,
+              4
+            ],
+            "name": "red_key"
+          },
+          {
+            "pos": [
+              2,
+              2
+            ],
+            "name": "blue_key"
+          },
+          {
+            "pos": [
+              4,
+              0
+            ],
+            "name": "parcel"
+          }
+        ],
+        "doors": [
+          {
+            "pos": [
+              0,
+              3
+            ],
+            "colour": "blue",
+            "open": false
+          },
+          {
+            "pos": [
+              4,
+              3
+            ],
+            "colour": "red",
+            "open": false
+          }
+        ],
+        "walls": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            3,
+            3
+          ]
+        ]
+      }
+    },
+    {
+      "index": 1,
+      "action": "move down",
+      "ok": true,
+      "result": "at (0, 2)",
+      "error_type": null,
+      "energy": 32,
+      "observation": null,
+      "state": {
+        "ok": true,
+        "step": 2,
+        "position": [
+          0,
+          2
+        ],
+        "energy": 32,
+        "keys": [],
+        "carrying": null,
+        "goal": [
+          4,
+          4
+        ],
+        "items": [
+          {
+            "pos": [
+              0,
+              4
+            ],
+            "name": "red_key"
+          },
+          {
+            "pos": [
+              2,
+              2
+            ],
+            "name": "blue_key"
+          },
+          {
+            "pos": [
+              4,
+              0
+            ],
+            "name": "parcel"
+          }
+        ],
+        "doors": [
+          {
+            "pos": [
+              0,
+              3
+            ],
+            "colour": "blue",
+            "open": false
+          },
+          {
+            "pos": [
+              4,
+              3
+            ],
+            "colour": "red",
+            "open": false
+          }
+        ],
+        "walls": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            3,
+            3
+          ]
+        ]
+      }
+    },
+    {
+      "index": 2,
+      "action": "move right",
+      "ok": true,
+      "result": "at (1, 2)",
+      "error_type": null,
+      "energy": 31,
+      "observation": null,
+      "state": {
+        "ok": true,
+        "step": 3,
+        "position": [
+          1,
+          2
+        ],
+        "energy": 31,
+        "keys": [],
+        "carrying": null,
+        "goal": [
+          4,
+          4
+        ],
+        "items": [
+          {
+            "pos": [
+              0,
+              4
+            ],
+            "name": "red_key"
+          },
+          {
+            "pos": [
+              2,
+              2
+            ],
+            "name": "blue_key"
+          },
+          {
+            "pos": [
+              4,
+              0
+            ],
+            "name": "parcel"
+          }
+        ],
+        "doors": [
+          {
+            "pos": [
+              0,
+              3
+            ],
+            "colour": "blue",
+            "open": false
+          },
+          {
+            "pos": [
+              4,
+              3
+            ],
+            "colour": "red",
+            "open": false
+          }
+        ],
+        "walls": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            3,
+            3
+          ]
+        ]
+      }
+    },
+    {
+      "index": 3,
+      "action": "move right",
+      "ok": true,
+      "result": "at (2, 2)",
+      "error_type": null,
+      "energy": 30,
+      "observation": null,
+      "state": {
+        "ok": true,
+        "step": 4,
+        "position": [
+          2,
+          2
+        ],
+        "energy": 30,
+        "keys": [],
+        "carrying": null,
+        "goal": [
+          4,
+          4
+        ],
+        "items": [
+          {
+            "pos": [
+              0,
+              4
+            ],
+            "name": "red_key"
+          },
+          {
+            "pos": [
+              2,
+              2
+            ],
+            "name": "blue_key"
+          },
+          {
+            "pos": [
+              4,
+              0
+            ],
+            "name": "parcel"
+          }
+        ],
+        "doors": [
+          {
+            "pos": [
+              0,
+              3
+            ],
+            "colour": "blue",
+            "open": false
+          },
+          {
+            "pos": [
+              4,
+              3
+            ],
+            "colour": "red",
+            "open": false
+          }
+        ],
+        "walls": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            3,
+            3
+          ]
+        ]
+      }
+    },
+    {
+      "index": 4,
+      "action": "pick",
+      "ok": true,
+      "result": "picked blue_key",
+      "error_type": null,
+      "energy": 29,
+      "observation": null,
+      "state": {
+        "ok": true,
+        "step": 5,
+        "position": [
+          2,
+          2
+        ],
+        "energy": 29,
+        "keys": [
+          "blue_key"
+        ],
+        "carrying": null,
+        "goal": [
+          4,
+          4
+        ],
+        "items": [
+          {
+            "pos": [
+              0,
+              4
+            ],
+            "name": "red_key"
+          },
+          {
+            "pos": [
+              4,
+              0
+            ],
+            "name": "parcel"
+          }
+        ],
+        "doors": [
+          {
+            "pos": [
+              0,
+              3
+            ],
+            "colour": "blue",
+            "open": true
+          },
+          {
+            "pos": [
+              4,
+              3
+            ],
+            "colour": "red",
+            "open": false
+          }
+        ],
+        "walls": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            3,
+            3
+          ]
+        ]
+      }
+    },
+    {
+      "index": 5,
+      "action": "move down",
+      "ok": true,
+      "result": "at (2, 3)",
+      "error_type": null,
+      "energy": 28,
+      "observation": null,
+      "state": {
+        "ok": true,
+        "step": 6,
+        "position": [
+          2,
+          3
+        ],
+        "energy": 28,
+        "keys": [
+          "blue_key"
+        ],
+        "carrying": null,
+        "goal": [
+          4,
+          4
+        ],
+        "items": [
+          {
+            "pos": [
+              0,
+              4
+            ],
+            "name": "red_key"
+          },
+          {
+            "pos": [
+              4,
+              0
+            ],
+            "name": "parcel"
+          }
+        ],
+        "doors": [
+          {
+            "pos": [
+              0,
+              3
+            ],
+            "colour": "blue",
+            "open": true
+          },
+          {
+            "pos": [
+              4,
+              3
+            ],
+            "colour": "red",
+            "open": false
+          }
+        ],
+        "walls": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            3,
+            3
+          ]
+        ]
+      }
+    },
+    {
+      "index": 6,
+      "action": "move left",
+      "ok": false,
+      "result": "tool error: action not executed",
+      "error_type": "tool_error",
+      "energy": 27,
+      "observation": null,
+      "state": {
+        "ok": true,
+        "step": 7,
+        "position": [
+          2,
+          3
+        ],
+        "energy": 27,
+        "keys": [
+          "blue_key"
+        ],
+        "carrying": null,
+        "goal": [
+          4,
+          4
+        ],
+        "items": [
+          {
+            "pos": [
+              0,
+              4
+            ],
+            "name": "red_key"
+          },
+          {
+            "pos": [
+              4,
+              0
+            ],
+            "name": "parcel"
+          }
+        ],
+        "doors": [
+          {
+            "pos": [
+              0,
+              3
+            ],
+            "colour": "blue",
+            "open": true
+          },
+          {
+            "pos": [
+              4,
+              3
+            ],
+            "colour": "red",
+            "open": false
+          }
+        ],
+        "walls": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            3,
+            3
+          ]
+        ]
+      }
+    },
+    {
+      "index": 7,
+      "action": "move left",
+      "ok": true,
+      "result": "at (1, 3)",
+      "error_type": null,
+      "energy": 26,
+      "observation": null,
+      "state": {
+        "ok": true,
+        "step": 8,
+        "position": [
+          1,
+          3
+        ],
+        "energy": 26,
+        "keys": [
+          "blue_key"
+        ],
+        "carrying": null,
+        "goal": [
+          4,
+          4
+        ],
+        "items": [
+          {
+            "pos": [
+              0,
+              4
+            ],
+            "name": "red_key"
+          },
+          {
+            "pos": [
+              4,
+              0
+            ],
+            "name": "parcel"
+          }
+        ],
+        "doors": [
+          {
+            "pos": [
+              0,
+              3
+            ],
+            "colour": "blue",
+            "open": true
+          },
+          {
+            "pos": [
+              4,
+              3
+            ],
+            "colour": "red",
+            "open": false
+          }
+        ],
+        "walls": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            3,
+            3
+          ]
+        ]
+      }
+    },
+    {
+      "index": 8,
+      "action": "move left",
+      "ok": false,
+      "result": "tool error: action not executed",
+      "error_type": "tool_error",
+      "energy": 25,
+      "observation": null,
+      "state": {
+        "ok": true,
+        "step": 9,
+        "position": [
+          1,
+          3
+        ],
+        "energy": 25,
+        "keys": [
+          "blue_key"
+        ],
+        "carrying": null,
+        "goal": [
+          4,
+          4
+        ],
+        "items": [
+          {
+            "pos": [
+              0,
+              4
+            ],
+            "name": "red_key"
+          },
+          {
+            "pos": [
+              4,
+              0
+            ],
+            "name": "parcel"
+          }
+        ],
+        "doors": [
+          {
+            "pos": [
+              0,
+              3
+            ],
+            "colour": "blue",
+            "open": true
+          },
+          {
+            "pos": [
+              4,
+              3
+            ],
+            "colour": "red",
+            "open": false
+          }
+        ],
+        "walls": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            3,
+            3
+          ]
+        ]
+      }
+    },
+    {
+      "index": 9,
+      "action": "move left",
+      "ok": true,
+      "result": "at (0, 3)",
+      "error_type": null,
+      "energy": 24,
+      "observation": null,
+      "state": {
+        "ok": true,
+        "step": 10,
+        "position": [
+          0,
+          3
+        ],
+        "energy": 24,
+        "keys": [
+          "blue_key"
+        ],
+        "carrying": null,
+        "goal": [
+          4,
+          4
+        ],
+        "items": [
+          {
+            "pos": [
+              0,
+              4
+            ],
+            "name": "red_key"
+          },
+          {
+            "pos": [
+              4,
+              0
+            ],
+            "name": "parcel"
+          }
+        ],
+        "doors": [
+          {
+            "pos": [
+              0,
+              3
+            ],
+            "colour": "blue",
+            "open": true
+          },
+          {
+            "pos": [
+              4,
+              3
+            ],
+            "colour": "red",
+            "open": false
+          }
+        ],
+        "walls": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            3,
+            3
+          ]
+        ]
+      }
+    },
+    {
+      "index": 10,
+      "action": "move down",
+      "ok": true,
+      "result": "at (0, 4)",
+      "error_type": null,
+      "energy": 23,
+      "observation": null,
+      "state": {
+        "ok": true,
+        "step": 11,
+        "position": [
+          0,
+          4
+        ],
+        "energy": 23,
+        "keys": [
+          "blue_key"
+        ],
+        "carrying": null,
+        "goal": [
+          4,
+          4
+        ],
+        "items": [
+          {
+            "pos": [
+              0,
+              4
+            ],
+            "name": "red_key"
+          },
+          {
+            "pos": [
+              4,
+              0
+            ],
+            "name": "parcel"
+          }
+        ],
+        "doors": [
+          {
+            "pos": [
+              0,
+              3
+            ],
+            "colour": "blue",
+            "open": true
+          },
+          {
+            "pos": [
+              4,
+              3
+            ],
+            "colour": "red",
+            "open": false
+          }
+        ],
+        "walls": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            3,
+            3
+          ]
+        ]
+      }
+    },
+    {
+      "index": 11,
+      "action": "pick",
+      "ok": true,
+      "result": "picked red_key",
+      "error_type": null,
+      "energy": 22,
+      "observation": null,
+      "state": {
+        "ok": true,
+        "step": 12,
+        "position": [
+          0,
+          4
+        ],
+        "energy": 22,
+        "keys": [
+          "blue_key",
+          "red_key"
+        ],
+        "carrying": null,
+        "goal": [
+          4,
+          4
+        ],
+        "items": [
+          {
+            "pos": [
+              4,
+              0
+            ],
+            "name": "parcel"
+          }
+        ],
+        "doors": [
+          {
+            "pos": [
+              0,
+              3
+            ],
+            "colour": "blue",
+            "open": true
+          },
+          {
+            "pos": [
+              4,
+              3
+            ],
+            "colour": "red",
+            "open": true
+          }
+        ],
+        "walls": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            3,
+            3
+          ]
+        ]
+      }
+    },
+    {
+      "index": 12,
+      "action": "move up",
+      "ok": true,
+      "result": "at (0, 3)",
+      "error_type": null,
+      "energy": 21,
+      "observation": null,
+      "state": {
+        "ok": true,
+        "step": 13,
+        "position": [
+          0,
+          3
+        ],
+        "energy": 21,
+        "keys": [
+          "blue_key",
+          "red_key"
+        ],
+        "carrying": null,
+        "goal": [
+          4,
+          4
+        ],
+        "items": [
+          {
+            "pos": [
+              4,
+              0
+            ],
+            "name": "parcel"
+          }
+        ],
+        "doors": [
+          {
+            "pos": [
+              0,
+              3
+            ],
+            "colour": "blue",
+            "open": true
+          },
+          {
+            "pos": [
+              4,
+              3
+            ],
+            "colour": "red",
+            "open": true
+          }
+        ],
+        "walls": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            3,
+            3
+          ]
+        ]
+      }
+    },
+    {
+      "index": 13,
+      "action": "move up",
+      "ok": true,
+      "result": "at (0, 2)",
+      "error_type": null,
+      "energy": 20,
+      "observation": null,
+      "state": {
+        "ok": true,
+        "step": 14,
+        "position": [
+          0,
+          2
+        ],
+        "energy": 20,
+        "keys": [
+          "blue_key",
+          "red_key"
+        ],
+        "carrying": null,
+        "goal": [
+          4,
+          4
+        ],
+        "items": [
+          {
+            "pos": [
+              4,
+              0
+            ],
+            "name": "parcel"
+          }
+        ],
+        "doors": [
+          {
+            "pos": [
+              0,
+              3
+            ],
+            "colour": "blue",
+            "open": true
+          },
+          {
+            "pos": [
+              4,
+              3
+            ],
+            "colour": "red",
+            "open": true
+          }
+        ],
+        "walls": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            3,
+            3
+          ]
+        ]
+      }
+    },
+    {
+      "index": 14,
+      "action": "move up",
+      "ok": false,
+      "result": "tool error: action not executed",
+      "error_type": "tool_error",
+      "energy": 19,
+      "observation": null,
+      "state": {
+        "ok": true,
+        "step": 15,
+        "position": [
+          0,
+          2
+        ],
+        "energy": 19,
+        "keys": [
+          "blue_key",
+          "red_key"
+        ],
+        "carrying": null,
+        "goal": [
+          4,
+          4
+        ],
+        "items": [
+          {
+            "pos": [
+              4,
+              0
+            ],
+            "name": "parcel"
+          }
+        ],
+        "doors": [
+          {
+            "pos": [
+              0,
+              3
+            ],
+            "colour": "blue",
+            "open": true
+          },
+          {
+            "pos": [
+              4,
+              3
+            ],
+            "colour": "red",
+            "open": true
+          }
+        ],
+        "walls": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            3,
+            3
+          ]
+        ]
+      }
+    },
+    {
+      "index": 15,
+      "action": "move up",
+      "ok": false,
+      "result": "tool error: action not executed",
+      "error_type": "tool_error",
+      "energy": 18,
+      "observation": null,
+      "state": {
+        "ok": true,
+        "step": 16,
+        "position": [
+          0,
+          2
+        ],
+        "energy": 18,
+        "keys": [
+          "blue_key",
+          "red_key"
+        ],
+        "carrying": null,
+        "goal": [
+          4,
+          4
+        ],
+        "items": [
+          {
+            "pos": [
+              4,
+              0
+            ],
+            "name": "parcel"
+          }
+        ],
+        "doors": [
+          {
+            "pos": [
+              0,
+              3
+            ],
+            "colour": "blue",
+            "open": true
+          },
+          {
+            "pos": [
+              4,
+              3
+            ],
+            "colour": "red",
+            "open": true
+          }
+        ],
+        "walls": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            3,
+            3
+          ]
+        ]
+      }
+    }
+  ],
+  "plans": [
+    {
+      "revision": 0,
+      "actions": [
+        "move down",
+        "move down",
+        "move right",
+        "move right",
+        "pick",
+        "move down",
+        "move left",
+        "move left",
+        "move down",
+        "pick",
+        "move up",
+        "move up",
+        "move up",
+        "move up",
+        "move right",
+        "move right",
+        "move right",
+        "move right",
+        "pick",
+        "move down",
+        "move down",
+        "move down",
+        "move down",
+        "drop"
+      ],
+      "validation_errors": [],
+      "planner_error": null,
+      "recorded_at_step": 0,
+      "observation": {
+        "ok": true,
+        "step": 0,
+        "position": [
+          0,
+          0
+        ],
+        "energy": 34,
+        "keys": [],
+        "carrying": null,
+        "goal": [
+          4,
+          4
+        ],
+        "items": [
+          {
+            "pos": [
+              0,
+              4
+            ],
+            "name": "red_key"
+          },
+          {
+            "pos": [
+              2,
+              2
+            ],
+            "name": "blue_key"
+          },
+          {
+            "pos": [
+              4,
+              0
+            ],
+            "name": "parcel"
+          }
+        ],
+        "doors": [
+          {
+            "pos": [
+              0,
+              3
+            ],
+            "colour": "blue",
+            "open": false
+          },
+          {
+            "pos": [
+              4,
+              3
+            ],
+            "colour": "red",
+            "open": false
+          }
+        ],
+        "walls": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            3,
+            3
+          ]
+        ]
+      }
+    },
+    {
+      "revision": 1,
+      "actions": [
+        "move left",
+        "move left",
+        "move down",
+        "pick",
+        "move up",
+        "move up",
+        "move up",
+        "move up",
+        "move right",
+        "move right",
+        "move right",
+        "move right",
+        "pick",
+        "move down",
+        "move down",
+        "move down",
+        "move down",
+        "drop"
+      ],
+      "validation_errors": [],
+      "planner_error": null,
+      "recorded_at_step": 7,
+      "observation": {
+        "ok": true,
+        "step": 7,
+        "position": [
+          2,
+          3
+        ],
+        "energy": 27,
+        "keys": [
+          "blue_key"
+        ],
+        "carrying": null,
+        "goal": [
+          4,
+          4
+        ],
+        "items": [
+          {
+            "pos": [
+              0,
+              4
+            ],
+            "name": "red_key"
+          },
+          {
+            "pos": [
+              4,
+              0
+            ],
+            "name": "parcel"
+          }
+        ],
+        "doors": [
+          {
+            "pos": [
+              0,
+              3
+            ],
+            "colour": "blue",
+            "open": true
+          },
+          {
+            "pos": [
+              4,
+              3
+            ],
+            "colour": "red",
+            "open": false
+          }
+        ],
+        "walls": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            3,
+            3
+          ]
+        ]
+      }
+    },
+    {
+      "revision": 2,
+      "actions": [
+        "move left",
+        "move down",
+        "pick",
+        "move up",
+        "move up",
+        "move up",
+        "move up",
+        "move right",
+        "move right",
+        "move right",
+        "move right",
+        "pick",
+        "move down",
+        "move down",
+        "move down",
+        "move down",
+        "drop"
+      ],
+      "validation_errors": [],
+      "planner_error": null,
+      "recorded_at_step": 9,
+      "observation": {
+        "ok": true,
+        "step": 9,
+        "position": [
+          1,
+          3
+        ],
+        "energy": 25,
+        "keys": [
+          "blue_key"
+        ],
+        "carrying": null,
+        "goal": [
+          4,
+          4
+        ],
+        "items": [
+          {
+            "pos": [
+              0,
+              4
+            ],
+            "name": "red_key"
+          },
+          {
+            "pos": [
+              4,
+              0
+            ],
+            "name": "parcel"
+          }
+        ],
+        "doors": [
+          {
+            "pos": [
+              0,
+              3
+            ],
+            "colour": "blue",
+            "open": true
+          },
+          {
+            "pos": [
+              4,
+              3
+            ],
+            "colour": "red",
+            "open": false
+          }
+        ],
+        "walls": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            3,
+            3
+          ]
+        ]
+      }
+    },
+    {
+      "revision": 3,
+      "actions": [
+        "move up",
+        "move up",
+        "move right",
+        "move right",
+        "move right",
+        "move right",
+        "pick",
+        "move down",
+        "move down",
+        "move down",
+        "move down",
+        "drop"
+      ],
+      "validation_errors": [],
+      "planner_error": null,
+      "recorded_at_step": 15,
+      "observation": {
+        "ok": true,
+        "step": 15,
+        "position": [
+          0,
+          2
+        ],
+        "energy": 19,
+        "keys": [
+          "blue_key",
+          "red_key"
+        ],
+        "carrying": null,
+        "goal": [
+          4,
+          4
+        ],
+        "items": [
+          {
+            "pos": [
+              4,
+              0
+            ],
+            "name": "parcel"
+          }
+        ],
+        "doors": [
+          {
+            "pos": [
+              0,
+              3
+            ],
+            "colour": "blue",
+            "open": true
+          },
+          {
+            "pos": [
+              4,
+              3
+            ],
+            "colour": "red",
+            "open": true
+          }
+        ],
+        "walls": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            3,
+            3
+          ]
+        ]
+      }
+    }
+  ],
+  "revisions": [
+    {
+      "revision": 1,
+      "at_step": 7,
+      "cause": "'move left' -> tool error: action not executed",
+      "diagnosis": "transient tool failure; state unchanged, plan the remaining steps again",
+      "energy": 27
+    },
+    {
+      "revision": 2,
+      "at_step": 9,
+      "cause": "'move left' -> tool error: action not executed",
+      "diagnosis": "transient tool failure; state unchanged, plan the remaining steps again",
+      "energy": 25
+    },
+    {
+      "revision": 3,
+      "at_step": 15,
+      "cause": "'move up' -> tool error: action not executed",
+      "diagnosis": "transient tool failure; state unchanged, plan the remaining steps again",
+      "energy": 19
+    }
+  ],
+  "messages": [],
+  "fault_events": [
+    {
+      "step": 7,
+      "kind": "action_error",
+      "detail": "tool error on 'move left'"
+    },
+    {
+      "step": 9,
+      "kind": "action_error",
+      "detail": "tool error on 'move left'"
+    },
+    {
+      "step": 15,
+      "kind": "action_error",
+      "detail": "tool error on 'move up'"
+    },
+    {
+      "step": 16,
+      "kind": "action_error",
+      "detail": "tool error on 'move up'"
+    }
+  ],
+  "usage": [
+    {
+      "role": "planner",
+      "planner": "offline",
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "prompt_chars": 775
+    },
+    {
+      "role": "planner",
+      "planner": "offline",
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "prompt_chars": 863
+    },
+    {
+      "role": "planner",
+      "planner": "offline",
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "prompt_chars": 985
+    },
+    {
+      "role": "planner",
+      "planner": "offline",
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "prompt_chars": 1080
+    }
+  ],
+  "scenario": "action_fault"
+}
