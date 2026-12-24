@@ -1,4 +1,5 @@
 import logging
+import os
 import time
 from contextlib import asynccontextmanager
 
@@ -35,7 +36,8 @@ def bootstrap_admin() -> None:
 @asynccontextmanager
 async def lifespan(_: FastAPI):
     bootstrap_admin()
-    fail_orphans()
+    if not os.getenv("VERCEL"):
+        fail_orphans()
     yield
 
 

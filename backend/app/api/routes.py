@@ -1,4 +1,5 @@
 import json
+import os
 import uuid
 from collections import OrderedDict
 from pathlib import Path
@@ -106,6 +107,11 @@ def run_benchmark(body: BenchmarkRequest, db: Session = Depends(get_db)):
         config = _config(body)
         service.check_runnable(config.planner, config.total())
         experiment = repo.create(db, body.name, config.to_dict(), config.total(), "queued")
+    if os.getenv("VERCEL"):
+        # Serverless functions freeze after responding, so run synchronously on Vercel.
+        service.run_job(experiment.id)
+        db.refresh(experiment)
+        return ok({"id": experiment.id, "status": experiment.status, "total": experiment.total})
     service.executor.submit(service.run_job, experiment.id)
     return ok({"id": experiment.id, "status": "queued", "total": experiment.total})
 
